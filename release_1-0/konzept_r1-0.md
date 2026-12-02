@@ -1,0 +1,225 @@
+# Konzept Next Release 1.0
+
+Dokumentstruktur:
+
+* [Einleitung und Einordnung](#einleitung-und-einordnung)
+* [Themen-Konfiguration: Metamodell und Migration](#themen-konfiguration-metamodell-und-migration)
+* [Themen-Konfiguration: ETL und Deployment](#themen-konfiguration-etl-und-deployment)
+* [Anpassung von Funktionalen Einheiten](#anpassung-von-funktionalen-einheiten)
+* [Infrastruktur (Umgebungen)](#infrastruktur-umgebungen)
+* [Übergeordnete Arbeiten](#übergeordnete-arbeiten)
+
+## Einleitung und Einordnung
+
+### Inhaltliche Ziele
+
+Nachfolgende Anforderungen an Release 1.0 entsprechen einem Subset der Next-Ziele:
+
+1. **"Configuration as Code" anstatt zentrale Datenbank**\
+   SIMI ist als Applikation abgelöst:\
+   Die Themen-Konfiguration ist von der SIMI-DB unabhängig und dateibasiert, git-versioniert und themenorientiert aufgebaut.
+   Die Konfigurationsdateien sind menschenlesbar und validierbar.
+2. **Themen-Rollout anstatt globales Layer-Rollout**\
+   SIMI ist als Prozess abgelöst:\
+   Themen werden kontinuierlich und unabhängig voneinander über eine CI/CD-Pipeline bereitgestellt.
+3. **"Single Source of Truth" für Themen-Konfiguration**\
+   Die vollständige Themen-Konfiguration ist an einem Ort zusammengeführt.
+
+### Vorgehensziele
+
+Die Konfiguration von QWC 2027 ist anders aufgeteilt als bisher, und mit QGIS Server 4.x kann eine technische Schuld bei der Konfiguration von Facade-Layern aufgelöst werden.
+Das bedingt eine Anpassung der Themen-Konfiguration und ihrer Transformation.
+Diese Anpassung soll jedoch nicht gleichzeitig mit dem Umstieg von SIMI auf NETL stattfinden, damit sich der Cutover auf den Wechsel der Konfigurationsquelle beschränkt, und die Ausgabe von NETL gegen die Ausgabe der bisherigen Pipeline geprüft werden kann.
+Daraus folgt: Next 1.0 soll die Komponenten-Konfiguration im Format der zum Zeitpunkt der SIMI-Ablösung produktiven Komponentenversionen erzeugen.
+QGIS Server 4.x und QWC 2027 werden vorgängig im Rahmen ihres Lifecycles eingeführt.
+Dafür werden die bestehenden sql2json-Templates angepasst.
+
+### Glossar
+
+| Begriff | Erklärung |
+| ------- | --------- |
+| Thema | Fachlich definiertes Gefäss für Themenbereitstellungen. Einem Thema sind eine oder mehrere Themenbereitstellungen zugeordnet, die typischerweise in einem gemeinsamen Nachführungsablauf gepflegt werden. |
+| Themenbereitstellung | Geodaten, die gemäss genau einem Datenmodell bereitgestellt werden. Für die Bereitstellung ist eine Themen-Konfiguration notwendig. Typischerweise umfasst die Themenbereitstellung ein ganzes Datenbankschema. |
+| Themen-Konfiguration | Konfiguration, die für die Bereitstellung von Geodaten notwendig ist, beispielsweise bereitzustellende Dateiformate. Im weiter gefassten Next-Rahmen zählt auch die themenspezifische Konfiguration für WebGIS Client und Dienste dazu. Die Themen-Konfiguration wird in einem sogenannten "Themen-Repository" abgelegt. |
+| (Themenbezogene) Komponenten-Konfiguration | Themenbezogene und grösstenteils aus der Themen-Konfiguration abgeleitete Konfiguration einer Komponente. Einfachheitshalber nachfolgend nur noch als "Komponenten-Konfiguration" bezeichnet. |
+| Applikations-Konfiguration | Themenunabhängige und applikationsspezifische Konfiguration einer Komponente, beispielsweise zu Arbeitsspeicher und Pfaden. |
+
+### Ist-Zustand: Datenflüsse rund um SIMI
+
+![Datenflüsse rund um SIMI: Eingaben und GRETL-Jobs schreiben in die SIMI-DB (INT und PROD); Pipelines, Jobs und der SIMI-Service versorgen daraus die Produkte](images/simi_konfigurationsfluesse.svg)
+
+### Ist- vs. Soll-Zustand Themen-Rollout
+
+Weitere Aspekte des Themen-Rollouts, noch nicht in der Übersicht enthalten:
+- Testumgebung
+- Lokale Validierung
+- Publikationsdatum
+- ...
+
+![Vergleich des Ist-Zustands (Layer-Rollout) mit dem Soll-Zustand (Next 1.0, Next Endausbau)](images/next_themen-rollout_schritte.svg)
+
+## Themen-Konfiguration: Metamodell und Migration
+
+### Themen-Repository
+
+**Verantwortlich:** CR
+
+Spezifikation, JSON-Schema, SchuBAn?
+
+Gebietseinteilungen? → Themenübergreifende Konfiguration?
+
+### Themen-Migration
+
+**Verantwortlich:** CR
+
+Methodik, PoC
+
+## Themen-Konfiguration: ETL und Deployment
+
+### Komponenten-Konfiguration
+
+**Verantwortlich:** OJ
+
+Suchindex: Bisher GRETL-Job auf SIMI-View; neu GRETL-Job auf NETL-Ausgabe? Direkt NETL?
+
+### Datenblatt-Erstellung
+
+**Verantwortlich:** SZ
+
+NETL erstellt die Komponenten-Konfiguration für den Datenbezug inkl. Publikationsdaten.
+Das ist die neue Grundlage für das Datenblatt.
+
+NETL erstellt zudem ein themenübergreifendes JSON mit Datenbeschreibungen.
+Ablage des JSONs?
+Das jeweilige Thema wird vom Publisher daraus extrahiert und auf der Dateiablage abgelegt und archiviert.
+
+Dieser Ablauf hat zur Folge, dass das Publikationsdatum in der Datenbeschreibung bis zu 24h hinterherhinkt (NETL schreibt beim nächtlichen Rollout ein globales JSON mit den zu diesem Zeitpunkt aktuellen Publikationsdaten).
+Alternativ könnte der Publisher zur Laufzeit das Publikationsdatum anreichern.
+Hier müssen Aufwand und Ertrag abgewogen werden.
+
+Auf der Integrations-/Preview-Umgebung gibt es kein Publikationsdatum - bisher hat der Layer-Rollout-Job "künstliche" Publikationsdaten geschrieben, damit die Datensuche etwas anzeigt (?). Wie lösen ohne Layer-Rollout? Soll die Datensuche nicht filtern auf der Review-Umgebung?
+
+### Klassen- und Attributbeschreibungen
+
+**Verantwortlich:** OJ
+
+Ziel ist eine einzige Quelle: die Datenmodelle.
+
+Das hat zur Folge, dass für Klassenbeschreibungen keine HTML-Tags mehr eingesetzt werden können.
+Für Theme-Beschreibungen hingegen schon.
+
+Wie fliesst diese Information zu den Komponenten?
+
+Wo man diese Kommentare braucht:
+
+- Attributbeschreibung für Datenbeschreibung (für Datenbezug)
+- Klassenbeschreibung auch im WGC (Layer)
+
+Problematisch am Modell als Quelle: objektrelational, Beispiel Vererbung – wie werden Kommentare übernommen?
+
+Lösungsidee: Kommentar referenzieren im JSON.
+Könnte der Schema-Reader-Ersatz übernehmen (vgl. [Spezifikation Entwicklungsumgebung](#spezifikation-entwicklungsumgebung)) und für den Themenintegrator ein Template vorausfüllen (das kann auch ein standalone SQL-Query sein).
+Weniger schön: Kommentar im JSON, Modell ohne Kommentare.
+
+Abbildung von Kommentaren im Modell: Titel und Keywords als Metaattribut, aber Attributkommentare als Kommentare, damit sie via ili2pg/ModelBaker im Erfassungsformular landen ("Edge-Case" Erfassung)?
+
+### Nationale Dateninfrastruktur (bisher geocat.ch)
+
+**Verantwortlich:** SZ
+
+1:1-Migration nach NETL?
+
+Ablösung durch einen Export nach opendata.swiss (vgl. Datenportal)?
+
+### Jenkins-Pipeline Themen-Rollout
+
+**Verantwortlich:** MP
+
+Wird das App-Deployment vom Themen-Rollout getrennt, d.h. die alten Pipelines WebGISClient und sodata bleiben bestehen, reduziert auf das App-Deployment? Wird sql2json für die 9 statischen Configs abgelöst (ist abhängig von SIMI-DB)?
+Wie umfangreich wären die Doppelspurigkeiten – evtl. nur der Neustart der Pods?
+
+Config-Deployment auf Testumgebung gleich wie Review?
+Config-Deployment auf Basis eines fixierten Repo-Zustands (git-Tag)?
+Müsste der previous-Stand auf S3 ignoriert werden?
+Der Datenstand in der DB muss zum Repo-Zustand passen.
+
+## Anpassung von Funktionalen Einheiten
+
+### QM-Bericht (agi_qm_betrieb)
+
+**Verantwortlich:** OJ
+
+Evtl. teilweise Übernahme in NETL
+
+### Kartenkatalog
+
+**Verantwortlich:** SZ
+
+Scheint Stand heute nur aus einem Datenjob zu bestehen, der Daten aus SIMI aufbereitet und in der Erfassungs-DB ablegt.
+Genauerer Ist-Zustand muss geklärt werden und eine Dokumentation der funktionalen Einheit erstellt.
+Was muss erledigt werden im Rahmen von Next 1.0 – reicht ein Umschreiben des Datenjobs auf Themen-Repository?
+
+## Datenbezug
+
+**Verantwortlich:** OJ
+
+Abstimmung mit geplanten Änderungen anlässlich des Datenportals.
+
+## Infrastruktur (Umgebungen)
+
+### Spezifikation Entwicklungsumgebung
+
+**Verantwortlich:** OJ
+
+Ersatz für den SIMI-Schema-Reader:
+
+- Aspekt 1: Validierung – erledigt künftig NETL
+- Aspekt 2: Erleichterung der Konfiguration durch Themenintegratoren
+
+## Übergeordnete Arbeiten
+
+### Umgang mit der ÖREB-Infrastruktur
+
+**Verantwortlich:** SZ
+
+Läuft mit eigenen DBs, Services (WMS, …), Pipelines (?) (Ist-Zustand bestätigen und schriftlich festhalten).
+Kann man den ÖREB-Kataster von Next 1.0 ausklammern oder gibt es doch Abhängigkeiten?
+Soll der ÖREB-Kataster künftig weiterhin getrennt von den restlichen Themen betrieben werden, technisch und organisatorisch?
+
+### Cutover- und Rollback-Plan
+
+**Verantwortlich:** CR
+
+Kann die Projektplanung beeinflussen (welche APs in welcher Reihenfolge)
+
+Runbook
+
+Pipelines: Abhängig vom Entscheid, ob die alten (oder neue) Pipelines für das App-Deployment separat vom Themen-Rollout betrieben werden.
+
+Abbau der Integrationsumgebung resp. Integrations-DBs: Abhängigkeiten identifizieren und Migrationswege bestimmen:
+
+- eBauSO
+- SoLocator Einstellungen
+- QGIS pgservicefile
+- GIS Koordinatoren
+- GRETL-Jenkins Integration
+- Suchindex
+- …
+
+### Prozesseinführung Themen-Integration
+
+**Verantwortlich:** CR
+
+Kommunikation, Schulung, Dokumentation
+
+Benutzerhandbuch
+
+### Rückbauten
+
+**Verantwortlich:** CR
+
+tbd
+
+## Post 1.0 / Ausblick
+
+Hier alles festhalten, was bei der Konzeption von 1.0 auftaucht und bei der Planung des nächsten Releases bedacht werden soll.
