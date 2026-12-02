@@ -1,0 +1,240 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1655" height="1054" viewBox="0 0 1655 1054" xmlns:c2pa="http://c2pa.org/manifest">
+	<rect width="1655" height="1054" fill="#FFFFFF"/>
+	<text x="507.0" y="30" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="bold" fill="#2C2C2A">Ist-Zustand</text>
+	<text x="961.0" y="30" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="bold" fill="#2C2C2A">Next 1.0</text>
+	<text x="1415.0" y="30" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="bold" fill="#2C2C2A">Next Endausbau</text>
+	<rect x="58" y="56" width="1577" height="20" rx="4" fill="#EEEDFE"/>
+	<text x="66" y="66.0" dominant-baseline="central" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.5" font-weight="bold" fill="#3C3489">Themenintegration</text>
+	<text x="64" y="95.0" dominant-baseline="central" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#2C2C2A">Quelle der Konfiguration</text>
+	<rect x="287" y="82" width="440" height="26" rx="4" fill="#FFFFFF" stroke="#B4B2A9" stroke-width="0.8"/>
+	<text x="295" y="95.0" dominant-baseline="central" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#2C2C2A">SIMI-DB je Umgebung</text>
+	<text x="719" y="95.0" text-anchor="end" dominant-baseline="central" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.5" font-style="italic" fill="#6E6C66">SIMI</text>
+	<rect x="741" y="82" width="440" height="26" rx="4" fill="#E1F5EE" stroke="#0F6E56" stroke-width="0.8"/>
+	<text x="749" y="95.0" dominant-baseline="central" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#085041" font-weight="bold">Themen-Repo</text>
+	<text x="1173" y="95.0" text-anchor="end" dominant-baseline="central" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.5" font-style="italic" fill="#6E6C66">Git</text>
+	<rect x="1195" y="82" width="440" height="26" rx="4" fill="#F1EFE8" stroke="#D3D1C7" stroke-width="0.8"/>
+	<text x="1203" y="95.0" dominant-baseline="central" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#444441">Themen-Repo</text>
+	<text x="1627" y="95.0" text-anchor="end" dominant-baseline="central" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.5" font-style="italic" fill="#6E6C66">Git</text>
+	<text x="64" y="129.0" dominant-baseline="central" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#2C2C2A">Prüfung vor dem Merge</text>
+	<rect x="287" y="116" width="440" height="26" rx="4" fill="#FFFFFF" stroke="#B4B2A9" stroke-width="0.8"/>
+	<text x="295" y="129.0" dominant-baseline="central" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#2C2C2A">–</text>
+	<rect x="741" y="116" width="440" height="26" rx="4" fill="#E1F5EE" stroke="#0F6E56" stroke-width="0.8"/>
+	<text x="749" y="129.0" dominant-baseline="central" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#085041" font-weight="bold">PR-Check mit NETL</text>
+	<text x="1173" y="129.0" text-anchor="end" dominant-baseline="central" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.5" font-style="italic" fill="#6E6C66">NETL</text>
+	<rect x="1195" y="116" width="440" height="26" rx="4" fill="#F1EFE8" stroke="#D3D1C7" stroke-width="0.8"/>
+	<text x="1203" y="129.0" dominant-baseline="central" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#444441">PR-Check mit NETL</text>
+	<text x="1627" y="129.0" text-anchor="end" dominant-baseline="central" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.5" font-style="italic" fill="#6E6C66">NETL</text>
+	<text x="64" y="163.0" dominant-baseline="central" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#2C2C2A">Pre-Prod Stand</text>
+	<rect x="287" y="150" width="440" height="26" rx="4" fill="#FFFFFF" stroke="#B4B2A9" stroke-width="0.8"/>
+	<text x="295" y="163.0" dominant-baseline="central" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#2C2C2A">SIMI-INT</text>
+	<text x="719" y="163.0" text-anchor="end" dominant-baseline="central" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.5" font-style="italic" fill="#6E6C66">SIMI</text>
+	<rect x="741" y="150" width="440" height="26" rx="4" fill="#E1F5EE" stroke="#0F6E56" stroke-width="0.8"/>
+	<text x="749" y="163.0" dominant-baseline="central" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#085041" font-weight="bold">main</text>
+	<text x="1173" y="163.0" text-anchor="end" dominant-baseline="central" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.5" font-style="italic" fill="#6E6C66">Git</text>
+	<rect x="1195" y="150" width="440" height="26" rx="4" fill="#F1EFE8" stroke="#D3D1C7" stroke-width="0.8"/>
+	<text x="1203" y="163.0" dominant-baseline="central" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#444441">main</text>
+	<text x="1627" y="163.0" text-anchor="end" dominant-baseline="central" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.5" font-style="italic" fill="#6E6C66">Git</text>
+	<text x="64" y="197.0" dominant-baseline="central" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#2C2C2A">Pre-Prod Umgebung</text>
+	<rect x="287" y="184" width="440" height="26" rx="4" fill="#FFFFFF" stroke="#B4B2A9" stroke-width="0.8"/>
+	<text x="295" y="197.0" dominant-baseline="central" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#2C2C2A">Integration mit eigener GeoDB</text>
+	<rect x="741" y="184" width="440" height="26" rx="4" fill="#F1EFE8" stroke="#D3D1C7" stroke-width="0.8"/>
+	<text x="749" y="197.0" dominant-baseline="central" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#444441">Integration mit eigener GeoDB</text>
+	<rect x="1195" y="184" width="440" height="26" rx="4" fill="#E1F5EE" stroke="#0F6E56" stroke-width="0.8"/>
+	<text x="1203" y="197.0" dominant-baseline="central" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#085041" font-weight="bold">Review auf der prod. GeoDB</text>
+	<text x="64" y="231.0" dominant-baseline="central" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#2C2C2A">Pre-Prod Deployment</text>
+	<rect x="287" y="218" width="440" height="26" rx="4" fill="#FFFFFF" stroke="#B4B2A9" stroke-width="0.8"/>
+	<text x="295" y="231.0" dominant-baseline="central" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#2C2C2A">manuell WGC-/sodata-Pipeline</text>
+	<text x="719" y="231.0" text-anchor="end" dominant-baseline="central" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.5" font-style="italic" fill="#6E6C66">App-Jenkins</text>
+	<rect x="741" y="218" width="440" height="26" rx="4" fill="#E1F5EE" stroke="#0F6E56" stroke-width="0.8"/>
+	<text x="749" y="231.0" dominant-baseline="central" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#085041" font-weight="bold">Themen-Rollout-Pipeline, bei Merge auf main</text>
+	<text x="1173" y="231.0" text-anchor="end" dominant-baseline="central" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.5" font-style="italic" fill="#6E6C66">App-Jenkins</text>
+	<rect x="1195" y="218" width="440" height="26" rx="4" fill="#F1EFE8" stroke="#D3D1C7" stroke-width="0.8"/>
+	<text x="1203" y="231.0" dominant-baseline="central" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#444441">Themen-Rollout-Pipeline, bei Merge auf main</text>
+	<text x="1627" y="231.0" text-anchor="end" dominant-baseline="central" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.5" font-style="italic" fill="#6E6C66">App-Jenkins</text>
+	<rect x="58" y="258" width="1577" height="20" rx="4" fill="#EEEDFE"/>
+	<text x="66" y="268.0" dominant-baseline="central" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.5" font-weight="bold" fill="#3C3489">Produktivsetzung</text>
+	<text x="64" y="297.0" dominant-baseline="central" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#2C2C2A">Prod Stand</text>
+	<rect x="287" y="284" width="440" height="26" rx="4" fill="#FFFFFF" stroke="#B4B2A9" stroke-width="0.8"/>
+	<text x="295" y="297.0" dominant-baseline="central" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#2C2C2A">Kopie von SIMI-INT</text>
+	<text x="719" y="297.0" text-anchor="end" dominant-baseline="central" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.5" font-style="italic" fill="#6E6C66">GRETL-Jenkins</text>
+	<rect x="741" y="284" width="440" height="26" rx="4" fill="#E1F5EE" stroke="#0F6E56" stroke-width="0.8"/>
+	<text x="749" y="297.0" dominant-baseline="central" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#085041" font-weight="bold">main + previous (S3) gemäss review_config</text>
+	<text x="1173" y="297.0" text-anchor="end" dominant-baseline="central" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.5" font-style="italic" fill="#6E6C66">NETL</text>
+	<rect x="1195" y="284" width="440" height="26" rx="4" fill="#F1EFE8" stroke="#D3D1C7" stroke-width="0.8"/>
+	<text x="1203" y="297.0" dominant-baseline="central" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#444441">main + previous (S3) gemäss review_config</text>
+	<text x="1627" y="297.0" text-anchor="end" dominant-baseline="central" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.5" font-style="italic" fill="#6E6C66">NETL</text>
+	<text x="64" y="331.0" dominant-baseline="central" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#2C2C2A">Prod Deployment</text>
+	<rect x="287" y="318" width="440" height="26" rx="4" fill="#FFFFFF" stroke="#B4B2A9" stroke-width="0.8"/>
+	<text x="295" y="331.0" dominant-baseline="central" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#2C2C2A">manuell Layer-Rollout-Job, WGC-/sodata-Pipelines</text>
+	<text x="719" y="331.0" text-anchor="end" dominant-baseline="central" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.5" font-style="italic" fill="#6E6C66">GRETL-/App-Jenkins</text>
+	<rect x="741" y="318" width="440" height="26" rx="4" fill="#E1F5EE" stroke="#0F6E56" stroke-width="0.8"/>
+	<text x="749" y="331.0" dominant-baseline="central" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#085041" font-weight="bold">Themen-Rollout-Pipeline, nächtlich</text>
+	<text x="1173" y="331.0" text-anchor="end" dominant-baseline="central" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.5" font-style="italic" fill="#6E6C66">App-Jenkins</text>
+	<rect x="1195" y="318" width="440" height="26" rx="4" fill="#F1EFE8" stroke="#D3D1C7" stroke-width="0.8"/>
+	<text x="1203" y="331.0" dominant-baseline="central" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#444441">Themen-Rollout-Pipeline, nächtlich</text>
+	<text x="1627" y="331.0" text-anchor="end" dominant-baseline="central" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.5" font-style="italic" fill="#6E6C66">App-Jenkins</text>
+	<text x="64" y="365.0" dominant-baseline="central" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#2C2C2A">Prüfung vor Prod</text>
+	<rect x="287" y="352" width="440" height="26" rx="4" fill="#FFFFFF" stroke="#B4B2A9" stroke-width="0.8"/>
+	<text x="295" y="365.0" dominant-baseline="central" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#2C2C2A">Layer-Rollout-Job prüft Identifier, Gebietseinteilungen</text>
+	<text x="719" y="365.0" text-anchor="end" dominant-baseline="central" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.5" font-style="italic" fill="#6E6C66">GRETL-Jenkins</text>
+	<rect x="741" y="352" width="440" height="26" rx="4" fill="#E1F5EE" stroke="#0F6E56" stroke-width="0.8"/>
+	<text x="749" y="365.0" dominant-baseline="central" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#085041" font-weight="bold">Vorprüfung mit NETL</text>
+	<text x="1173" y="365.0" text-anchor="end" dominant-baseline="central" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.5" font-style="italic" fill="#6E6C66">NETL</text>
+	<rect x="1195" y="352" width="440" height="26" rx="4" fill="#F1EFE8" stroke="#D3D1C7" stroke-width="0.8"/>
+	<text x="1203" y="365.0" dominant-baseline="central" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#444441">Vorprüfung mit NETL</text>
+	<text x="1627" y="365.0" text-anchor="end" dominant-baseline="central" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.5" font-style="italic" fill="#6E6C66">NETL</text>
+	<rect x="58" y="392" width="1577" height="20" rx="4" fill="#EEEDFE"/>
+	<text x="66" y="402.0" dominant-baseline="central" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.5" font-weight="bold" fill="#3C3489">Ableitung (je Zielumgebung)</text>
+	<text x="64" y="431.0" dominant-baseline="central" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#2C2C2A">Werkzeug</text>
+	<rect x="287" y="418" width="440" height="26" rx="4" fill="#FFFFFF" stroke="#B4B2A9" stroke-width="0.8"/>
+	<text x="295" y="431.0" dominant-baseline="central" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#2C2C2A">sql2json, json2qgs, meta2file, SIMI-Views</text>
+	<text x="719" y="431.0" text-anchor="end" dominant-baseline="central" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.5" font-style="italic" fill="#6E6C66">App-Jenkins</text>
+	<rect x="741" y="418" width="440" height="26" rx="4" fill="#E1F5EE" stroke="#0F6E56" stroke-width="0.8"/>
+	<text x="749" y="431.0" dominant-baseline="central" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#085041" font-weight="bold">NETL inkl. json2qgs, einmal pro Stand</text>
+	<text x="1173" y="431.0" text-anchor="end" dominant-baseline="central" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.5" font-style="italic" fill="#6E6C66">NETL</text>
+	<rect x="1195" y="418" width="440" height="26" rx="4" fill="#F1EFE8" stroke="#D3D1C7" stroke-width="0.8"/>
+	<text x="1203" y="431.0" dominant-baseline="central" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#444441">NETL inkl. json2qgs, einmal pro Stand</text>
+	<text x="1627" y="431.0" text-anchor="end" dominant-baseline="central" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.5" font-style="italic" fill="#6E6C66">NETL</text>
+	<text x="64" y="465.0" dominant-baseline="central" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#2C2C2A">Statische Service-Configs</text>
+	<rect x="287" y="452" width="440" height="26" rx="4" fill="#FFFFFF" stroke="#B4B2A9" stroke-width="0.8"/>
+	<text x="295" y="465.0" dominant-baseline="central" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#2C2C2A">sql2json (9 Services)</text>
+	<text x="719" y="465.0" text-anchor="end" dominant-baseline="central" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.5" font-style="italic" fill="#6E6C66">App-Jenkins</text>
+	<rect x="741" y="452" width="440" height="26" rx="4" fill="#E1F5EE" stroke="#0F6E56" stroke-width="0.8"/>
+	<text x="749" y="465.0" dominant-baseline="central" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#085041" font-weight="bold">sql2json ohne SIMI-DB oder ablösen? (tbd)</text>
+	<text x="1173" y="465.0" text-anchor="end" dominant-baseline="central" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.5" font-style="italic" fill="#6E6C66">App-Jenkins</text>
+	<rect x="1195" y="452" width="440" height="26" rx="4" fill="#F1EFE8" stroke="#D3D1C7" stroke-width="0.8"/>
+	<text x="1203" y="465.0" dominant-baseline="central" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#444441">sql2json ohne SIMI-DB oder ablösen? (tbd)</text>
+	<text x="1627" y="465.0" text-anchor="end" dominant-baseline="central" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.5" font-style="italic" fill="#6E6C66">App-Jenkins</text>
+	<text x="64" y="499.0" dominant-baseline="central" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#2C2C2A">Format Service-Configs, QGS</text>
+	<rect x="287" y="486" width="440" height="26" rx="4" fill="#FFFFFF" stroke="#B4B2A9" stroke-width="0.8"/>
+	<text x="295" y="499.0" dominant-baseline="central" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#2C2C2A">heutige Formate</text>
+	<text x="719" y="499.0" text-anchor="end" dominant-baseline="central" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.5" font-style="italic" fill="#6E6C66">App-Jenkins</text>
+	<rect x="741" y="486" width="440" height="26" rx="4" fill="#F1EFE8" stroke="#D3D1C7" stroke-width="0.8"/>
+	<text x="749" y="499.0" dominant-baseline="central" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#444441">heutige Formate</text>
+	<text x="1173" y="499.0" text-anchor="end" dominant-baseline="central" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.5" font-style="italic" fill="#6E6C66">NETL</text>
+	<rect x="1195" y="486" width="440" height="26" rx="4" fill="#F1EFE8" stroke="#D3D1C7" stroke-width="0.8"/>
+	<text x="1203" y="499.0" dominant-baseline="central" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#444441">heutige Formate</text>
+	<text x="1627" y="499.0" text-anchor="end" dominant-baseline="central" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.5" font-style="italic" fill="#6E6C66">NETL</text>
+	<text x="64" y="533.0" dominant-baseline="central" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#2C2C2A">Format Datenbezug</text>
+	<rect x="287" y="520" width="440" height="26" rx="4" fill="#FFFFFF" stroke="#B4B2A9" stroke-width="0.8"/>
+	<text x="295" y="533.0" dominant-baseline="central" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#2C2C2A">datasearch.xml</text>
+	<text x="719" y="533.0" text-anchor="end" dominant-baseline="central" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.5" font-style="italic" fill="#6E6C66">App-Jenkins</text>
+	<rect x="741" y="520" width="440" height="26" rx="4" fill="#E1F5EE" stroke="#0F6E56" stroke-width="0.8"/>
+	<text x="749" y="533.0" dominant-baseline="central" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#085041" font-weight="bold">XTF</text>
+	<text x="1173" y="533.0" text-anchor="end" dominant-baseline="central" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.5" font-style="italic" fill="#6E6C66">NETL</text>
+	<rect x="1195" y="520" width="440" height="26" rx="4" fill="#F1EFE8" stroke="#D3D1C7" stroke-width="0.8"/>
+	<text x="1203" y="533.0" dominant-baseline="central" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#444441">XTF</text>
+	<text x="1627" y="533.0" text-anchor="end" dominant-baseline="central" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.5" font-style="italic" fill="#6E6C66">NETL</text>
+	<text x="64" y="567.0" dominant-baseline="central" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#2C2C2A">Format Datenbeschreibung</text>
+	<rect x="287" y="554" width="440" height="26" rx="4" fill="#FFFFFF" stroke="#B4B2A9" stroke-width="0.8"/>
+	<text x="295" y="567.0" dominant-baseline="central" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#2C2C2A">HTML vom SIMI-Service (/doc)</text>
+	<text x="719" y="567.0" text-anchor="end" dominant-baseline="central" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.5" font-style="italic" fill="#6E6C66">SIMI</text>
+	<rect x="741" y="554" width="440" height="26" rx="4" fill="#E1F5EE" stroke="#0F6E56" stroke-width="0.8"/>
+	<text x="749" y="567.0" dominant-baseline="central" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#085041" font-weight="bold">JSON</text>
+	<text x="1173" y="567.0" text-anchor="end" dominant-baseline="central" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.5" font-style="italic" fill="#6E6C66">NETL</text>
+	<rect x="1195" y="554" width="440" height="26" rx="4" fill="#F1EFE8" stroke="#D3D1C7" stroke-width="0.8"/>
+	<text x="1203" y="567.0" dominant-baseline="central" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#444441">JSON</text>
+	<text x="1627" y="567.0" text-anchor="end" dominant-baseline="central" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.5" font-style="italic" fill="#6E6C66">NETL</text>
+	<rect x="58" y="594" width="1577" height="20" rx="4" fill="#EEEDFE"/>
+	<text x="66" y="604.0" dominant-baseline="central" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.5" font-weight="bold" fill="#3C3489">Auslieferung (je Zielumgebung)</text>
+	<text x="64" y="633.0" dominant-baseline="central" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#2C2C2A">WGC, QGIS Server</text>
+	<rect x="287" y="620" width="440" height="26" rx="4" fill="#FFFFFF" stroke="#B4B2A9" stroke-width="0.8"/>
+	<text x="295" y="633.0" dominant-baseline="central" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#2C2C2A">oc rsync auf PVC</text>
+	<text x="719" y="633.0" text-anchor="end" dominant-baseline="central" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.5" font-style="italic" fill="#6E6C66">App-Jenkins</text>
+	<rect x="741" y="620" width="440" height="26" rx="4" fill="#F1EFE8" stroke="#D3D1C7" stroke-width="0.8"/>
+	<text x="749" y="633.0" dominant-baseline="central" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#444441">oc rsync auf PVC</text>
+	<text x="1173" y="633.0" text-anchor="end" dominant-baseline="central" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.5" font-style="italic" fill="#6E6C66">App-Jenkins</text>
+	<rect x="1195" y="620" width="440" height="26" rx="4" fill="#E1F5EE" stroke="#0F6E56" stroke-width="0.8"/>
+	<text x="1203" y="633.0" dominant-baseline="central" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#085041" font-weight="bold">S3 (tbd: auch statische?)</text>
+	<text x="1627" y="633.0" text-anchor="end" dominant-baseline="central" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.5" font-style="italic" fill="#6E6C66">App-Jenkins</text>
+	<text x="64" y="667.0" dominant-baseline="central" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#2C2C2A">Datenbezug</text>
+	<rect x="287" y="654" width="440" height="26" rx="4" fill="#FFFFFF" stroke="#B4B2A9" stroke-width="0.8"/>
+	<text x="295" y="667.0" dominant-baseline="central" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#2C2C2A">S3 (extern)</text>
+	<text x="719" y="667.0" text-anchor="end" dominant-baseline="central" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.5" font-style="italic" fill="#6E6C66">App-Jenkins</text>
+	<rect x="741" y="654" width="440" height="26" rx="4" fill="#F1EFE8" stroke="#D3D1C7" stroke-width="0.8"/>
+	<text x="749" y="667.0" dominant-baseline="central" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#444441">S3 (extern)</text>
+	<text x="1173" y="667.0" text-anchor="end" dominant-baseline="central" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.5" font-style="italic" fill="#6E6C66">App-Jenkins</text>
+	<rect x="1195" y="654" width="440" height="26" rx="4" fill="#F1EFE8" stroke="#D3D1C7" stroke-width="0.8"/>
+	<text x="1203" y="667.0" dominant-baseline="central" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#444441">S3 (extern)</text>
+	<text x="1627" y="667.0" text-anchor="end" dominant-baseline="central" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.5" font-style="italic" fill="#6E6C66">App-Jenkins</text>
+	<text x="64" y="701.0" dominant-baseline="central" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#2C2C2A">Nach extern</text>
+	<rect x="287" y="688" width="440" height="26" rx="4" fill="#FFFFFF" stroke="#B4B2A9" stroke-width="0.8"/>
+	<text x="295" y="701.0" dominant-baseline="central" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#2C2C2A">geocat-SFTP</text>
+	<text x="719" y="701.0" text-anchor="end" dominant-baseline="central" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.5" font-style="italic" fill="#6E6C66">App-Jenkins</text>
+	<rect x="741" y="688" width="440" height="26" rx="4" fill="#E1F5EE" stroke="#0F6E56" stroke-width="0.8"/>
+	<text x="749" y="701.0" dominant-baseline="central" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#085041" font-weight="bold">geocat-SFTP oder opendata.swiss (tbd)</text>
+	<text x="1173" y="701.0" text-anchor="end" dominant-baseline="central" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.5" font-style="italic" fill="#6E6C66">App-Jenkins</text>
+	<rect x="1195" y="688" width="440" height="26" rx="4" fill="#F1EFE8" stroke="#D3D1C7" stroke-width="0.8"/>
+	<text x="1203" y="701.0" dominant-baseline="central" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#444441">geocat-SFTP oder opendata.swiss (tbd)</text>
+	<text x="1627" y="701.0" text-anchor="end" dominant-baseline="central" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.5" font-style="italic" fill="#6E6C66">App-Jenkins</text>
+	<text x="64" y="735.0" dominant-baseline="central" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#2C2C2A">Layer-Suchindex</text>
+	<rect x="287" y="722" width="440" height="26" rx="4" fill="#FFFFFF" stroke="#B4B2A9" stroke-width="0.8"/>
+	<text x="295" y="735.0" dominant-baseline="central" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#2C2C2A">GRETL-Job auf SIMI-View</text>
+	<text x="719" y="735.0" text-anchor="end" dominant-baseline="central" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.5" font-style="italic" fill="#6E6C66">GRETL-Jenkins</text>
+	<rect x="741" y="722" width="440" height="26" rx="4" fill="#E1F5EE" stroke="#0F6E56" stroke-width="0.8"/>
+	<text x="749" y="735.0" dominant-baseline="central" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#085041" font-weight="bold">NETL legt Index an? (tbd)</text>
+	<text x="1173" y="735.0" text-anchor="end" dominant-baseline="central" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.5" font-style="italic" fill="#6E6C66">NETL</text>
+	<rect x="1195" y="722" width="440" height="26" rx="4" fill="#E1F5EE" stroke="#0F6E56" stroke-width="0.8"/>
+	<text x="1203" y="735.0" dominant-baseline="central" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#085041" font-weight="bold">NETL legt Index an? Separate Tabellen? (tbd)</text>
+	<text x="1627" y="735.0" text-anchor="end" dominant-baseline="central" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.5" font-style="italic" fill="#6E6C66">NETL</text>
+	<rect x="58" y="762" width="1577" height="20" rx="4" fill="#EEEDFE"/>
+	<text x="66" y="772.0" dominant-baseline="central" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.5" font-weight="bold" fill="#3C3489">Aktivierung (je Zielumgebung)</text>
+	<text x="64" y="801.0" dominant-baseline="central" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#2C2C2A">WGC, QGIS Server</text>
+	<rect x="287" y="788" width="440" height="26" rx="4" fill="#FFFFFF" stroke="#B4B2A9" stroke-width="0.8"/>
+	<text x="295" y="801.0" dominant-baseline="central" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#2C2C2A">Restart (bei "Rollout")</text>
+	<text x="719" y="801.0" text-anchor="end" dominant-baseline="central" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.5" font-style="italic" fill="#6E6C66">App-Jenkins</text>
+	<rect x="741" y="788" width="440" height="26" rx="4" fill="#E1F5EE" stroke="#0F6E56" stroke-width="0.8"/>
+	<text x="749" y="801.0" dominant-baseline="central" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#085041" font-weight="bold">Restart (immer)</text>
+	<text x="1173" y="801.0" text-anchor="end" dominant-baseline="central" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.5" font-style="italic" fill="#6E6C66">App-Jenkins</text>
+	<rect x="1195" y="788" width="440" height="26" rx="4" fill="#E1F5EE" stroke="#0F6E56" stroke-width="0.8"/>
+	<text x="1203" y="801.0" dominant-baseline="central" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#085041" font-weight="bold">Restart (immer) mit Init-Container (S3)</text>
+	<text x="1627" y="801.0" text-anchor="end" dominant-baseline="central" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.5" font-style="italic" fill="#6E6C66">App-Jenkins</text>
+	<text x="64" y="835.0" dominant-baseline="central" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#2C2C2A">Datenbezug</text>
+	<rect x="287" y="822" width="440" height="26" rx="4" fill="#FFFFFF" stroke="#B4B2A9" stroke-width="0.8"/>
+	<text x="295" y="835.0" dominant-baseline="central" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#2C2C2A">Restart (immer)</text>
+	<text x="719" y="835.0" text-anchor="end" dominant-baseline="central" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.5" font-style="italic" fill="#6E6C66">App-Jenkins</text>
+	<rect x="741" y="822" width="440" height="26" rx="4" fill="#F1EFE8" stroke="#D3D1C7" stroke-width="0.8"/>
+	<text x="749" y="835.0" dominant-baseline="central" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#444441">Restart (immer)</text>
+	<text x="1173" y="835.0" text-anchor="end" dominant-baseline="central" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.5" font-style="italic" fill="#6E6C66">App-Jenkins</text>
+	<rect x="1195" y="822" width="440" height="26" rx="4" fill="#E1F5EE" stroke="#0F6E56" stroke-width="0.8"/>
+	<text x="1203" y="835.0" dominant-baseline="central" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#085041" font-weight="bold">Restart (immer) oder Reload (tbd)</text>
+	<text x="1627" y="835.0" text-anchor="end" dominant-baseline="central" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.5" font-style="italic" fill="#6E6C66">offen</text>
+	<rect x="58" y="876" width="1577" height="20" rx="4" fill="#EEEDFE"/>
+	<text x="66" y="886.0" dominant-baseline="central" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.5" font-weight="bold" fill="#3C3489">Übergreifend</text>
+	<text x="64" y="915.0" dominant-baseline="central" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#2C2C2A">Pipelines, Jobs</text>
+	<rect x="287" y="902" width="440" height="26" rx="4" fill="#FFFFFF" stroke="#B4B2A9" stroke-width="0.8"/>
+	<text x="295" y="915.0" dominant-baseline="central" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#2C2C2A">WGC-Pipeline inkl. Suchindex, sodata-Pipeline, Layer-Rollout-Job</text>
+	<rect x="741" y="902" width="440" height="26" rx="4" fill="#E1F5EE" stroke="#0F6E56" stroke-width="0.8"/>
+	<text x="749" y="915.0" dominant-baseline="central" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#085041" font-weight="bold">Themen-Rollout-Pipeline; WGC-/sodata-Pipeline für App</text>
+	<rect x="1195" y="902" width="440" height="26" rx="4" fill="#F1EFE8" stroke="#D3D1C7" stroke-width="0.8"/>
+	<text x="1203" y="915.0" dominant-baseline="central" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#444441">Themen-Rollout-Pipeline; WGC-/sodata-Pipeline für App</text>
+	<text x="64" y="949.0" dominant-baseline="central" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#2C2C2A">Nachvollziehbarkeit</text>
+	<rect x="287" y="936" width="440" height="26" rx="4" fill="#FFFFFF" stroke="#B4B2A9" stroke-width="0.8"/>
+	<text x="295" y="949.0" dominant-baseline="central" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#2C2C2A">Jenkins-Archiv</text>
+	<rect x="741" y="936" width="440" height="26" rx="4" fill="#E1F5EE" stroke="#0F6E56" stroke-width="0.8"/>
+	<text x="749" y="949.0" dominant-baseline="central" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#085041" font-weight="bold">Git, Jenkins-Archiv, Manifeste auf S3</text>
+	<rect x="1195" y="936" width="440" height="26" rx="4" fill="#F1EFE8" stroke="#D3D1C7" stroke-width="0.8"/>
+	<text x="1203" y="949.0" dominant-baseline="central" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#444441">Git, Jenkins-Archiv, Manifeste auf S3</text>
+	<text x="64" y="983.0" dominant-baseline="central" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#2C2C2A">Rückfall</text>
+	<rect x="287" y="970" width="440" height="26" rx="4" fill="#FFFFFF" stroke="#B4B2A9" stroke-width="0.8"/>
+	<text x="295" y="983.0" dominant-baseline="central" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#2C2C2A">DB-Restore</text>
+	<rect x="741" y="970" width="440" height="26" rx="4" fill="#E1F5EE" stroke="#0F6E56" stroke-width="0.8"/>
+	<text x="749" y="983.0" dominant-baseline="central" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#085041" font-weight="bold">git revert des Squash-Commits</text>
+	<rect x="1195" y="970" width="440" height="26" rx="4" fill="#F1EFE8" stroke="#D3D1C7" stroke-width="0.8"/>
+	<text x="1203" y="983.0" dominant-baseline="central" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#444441">git revert des Squash-Commits</text>
+	<line x1="24" y1="60" x2="24" y2="836" stroke="#5F5E5A" stroke-width="2.5"/>
+	<polygon points="16,834 32,834 24,848" fill="#5F5E5A"/>
+	<text x="16" y="448" transform="rotate(-90 16 448)" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="bold" fill="#5F5E5A">Ablauf Themen-Rollout</text>
+	<rect x="58" y="1020" width="24" height="14" rx="3" fill="#FFFFFF" stroke="#B4B2A9" stroke-width="0.8"/>
+	<text x="90" y="1027" dominant-baseline="central" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.5" fill="#444441">Ausgangslage</text>
+	<rect x="200.692265625" y="1020" width="24" height="14" rx="3" fill="#F1EFE8" stroke="#D3D1C7" stroke-width="0.8"/>
+	<text x="232.692265625" y="1027" dominant-baseline="central" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.5" fill="#444441">unverändert gegenüber der Spalte links</text>
+	<rect x="492.74078125" y="1020" width="24" height="14" rx="3" fill="#E1F5EE" stroke="#0F6E56" stroke-width="0.8"/>
+	<text x="524.74078125" y="1027" dominant-baseline="central" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.5" fill="#444441">geändert gegenüber der Spalte links</text>
+	<text x="765.979609375" y="1027" dominant-baseline="central" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.5" font-style="italic" fill="#6E6C66">NETL</text>
+	<text x="798.1853125" y="1027" dominant-baseline="central" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.5" fill="#444441">Träger der Funktion</text>
+	<metadata>
+		<c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTo5YjhmNGIzYi1hNGI3LTRjMmItYmY5NC1jMTY0ZmQ2YjBkNjQAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaMqqezJcFM3V/ovKLZEb1DoAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDpmMjk0NmQyZS0yOTVlLTRhYjYtOWRiNi1mNWI0MDNjZWU2ODNscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoXJ5T1h2pCSLqFGcWR7zzDAAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggmWMpLibxq+WYSFQ554IZWfsq7xQA4otemiOoCAKih2KkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaHzVreKHjxCzS3g6wRPBwl4AAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIErZexfipratgp2lYgZQFThOemp7GxSck2apWbcCSBKZZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GZnaZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjliOGY0YjNiLWE0YjctNGMyYi1iZjk0LWMxNjRmZDZiMGQ2NC9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjAzYmYxZjcyLTQ5MDktNDg5Ni1hN2M3LTgyNDM3ODQ1OGM1N3JjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCCZYykuJvGr5ZhIVDnnghlZ+yrvFADii16aI6gIAqKHYqJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggQAMcmVUmjB08PcUSNMj2rZaMmPR05eJN4juH/RUdvBWiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggpjn3rWZoko8pCM8bDiXxJd3TZigQJtPM0HvWdGNY2Rx0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQFoaMnecFg4NrcKVj1/XtjTvTgSy5ETRjgjN1zXOzIpvCOeo08BnOTYao8GcABPUKSaGky0DFPid1UHIIIhPcJQ=</c2pa:manifest>
+	</metadata>
+</svg>
