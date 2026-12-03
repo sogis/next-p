@@ -77,6 +77,33 @@ Spezifikation, JSON-Schema, SchuBAn?
 
 Gebietseinteilungen? -> Themenübergreifende Konfiguration?
 
+### [OJ] Klassen- und Attributbeschreibungen
+
+Ziel ist eine einzige Quelle: die Datenmodelle.
+
+Das hat zur Folge, dass für Klassenbeschreibungen keine HTML-Tags mehr eingesetzt werden können.
+Für Theme-Beschreibungen hingegen schon.
+
+Wie fliesst diese Information zu den Komponenten?
+
+Wo man diese Kommentare braucht:
+
+- Attributbeschreibung für Datenbeschreibung (für Datenbezug)
+- Klassenbeschreibung auch im WGC (Layer)
+
+Problematisch am Modell als Quelle: objektrelational, Beispiel Vererbung – wie werden Kommentare
+übernommen?
+
+Lösungsidee: Kommentar referenzieren im JSON.
+Könnte der Schema-Reader-Ersatz übernehmen und für den Themenintegrator ein
+Template vorausfüllen (das kann auch ein standalone SQL-Query sein) (wird definiert in [Spezifikation
+Entwicklungsumgebung](#spezifikation-entwicklungsumgebung)).
+Weniger schön: Kommentar im JSON, Modell ohne Kommentare.
+
+Abbildung von Kommentaren im Modell: Titel und Keywords als Metaattribut, aber Attributkommentare
+als Kommentare, damit sie via ili2pg/ModelBaker im Erfassungsformular landen ("Edge-Case"
+Erfassung)?
+
 ### [CR] Themen-Migration
 
 Methodik, PoC
@@ -97,33 +124,6 @@ Suchindex: Bisher GRETL-Job auf SIMI-View; neu GRETL-Job auf NETL-Ausgabe? Direk
 NETL erstellt ein themenübergreifendes JSON mit Datenbeschreibungen (für den Datenbezug). Ablage des JSONs?
 
 ### [OJ] NETL-Image
-
-### [OJ] Klassen- und Attributbeschreibungen
-
-Ziel ist eine einzige Quelle: die Datenmodelle.
-
-Das hat zur Folge, dass für Klassenbeschreibungen keine HTML-Tags mehr eingesetzt werden können.
-Für Theme-Beschreibungen hingegen schon.
-
-Wie fliesst diese Information zu den Komponenten?
-
-Wo man diese Kommentare braucht:
-
-- Attributbeschreibung für Datenbeschreibung (für Datenbezug)
-- Klassenbeschreibung auch im WGC (Layer)
-
-Problematisch am Modell als Quelle: objektrelational, Beispiel Vererbung – wie werden Kommentare
-übernommen?
-
-Lösungsidee: Kommentar referenzieren im JSON.
-Könnte der Schema-Reader-Ersatz übernehmen (vgl. [Spezifikation
-Entwicklungsumgebung](#spezifikation-entwicklungsumgebung)) und für den Themenintegrator ein
-Template vorausfüllen (das kann auch ein standalone SQL-Query sein).
-Weniger schön: Kommentar im JSON, Modell ohne Kommentare.
-
-Abbildung von Kommentaren im Modell: Titel und Keywords als Metaattribut, aber Attributkommentare
-als Kommentare, damit sie via ili2pg/ModelBaker im Erfassungsformular landen ("Edge-Case"
-Erfassung)?
 
 ### [SZ] Nationale Dateninfrastruktur (bisher geocat.ch)
 
@@ -201,12 +201,15 @@ Dieses Kapitel beschreibt Anpassungen an den verschiedenen Umgebungen:
 
 ### [OJ] Spezifikation Entwicklungsumgebung
 
+Definition des Funktionsumfangs der Entwicklungsumgebung für Release 1.0 und in groben Zügen für
+später (NETL, Datenbezug, QGIS Server, QWC, Tools, ...).
+
 Ersatz für den SIMI-Schema-Reader:
 
 - Aspekt 1: Validierung – erledigt künftig NETL
 - Aspekt 2: Erleichterung der Konfiguration durch Themenintegratoren
 
-Integration von NETL, Datenbezug, QGIS Server, QWC.
+### [AS] Entwicklungsumgebung: Integration von NETL
 
 ## Übergeordnete Arbeiten
 
@@ -230,17 +233,6 @@ Runbook
 Pipelines: Abhängig vom Entscheid, ob die alten (oder neue) Pipelines für das App-Deployment separat
 vom Themen-Rollout betrieben werden.
 
-Abbau der Integrationsumgebung resp. Integrations-DBs: Abhängigkeiten identifizieren und
-Migrationswege bestimmen:
-
-- eBauSO
-- SoLocator Einstellungen
-- QGIS pgservicefile
-- GIS Koordinatoren
-- GRETL-Jenkins Integration
-- Suchindex
-- …
-
 ### [CR] Prozesseinführung Themen-Integration
 
 Kommunikation, Schulung, Dokumentation
@@ -255,3 +247,52 @@ tbd
 
 Hier alles festhalten, was bei der Konzeption von 1.0 auftaucht und bei der Planung des nächsten
 Releases bedacht werden soll.
+
+### Entwicklungsumgebung: Integration des Datenbezugs
+
+### Entwicklungsumgebung: Integration von QGIS Server und QWC
+
+### Review-Umgebung: Aufbau
+
+### Integrationsumgebung: Rückbau
+
+Abbau der Integrationsumgebung resp. Integrations-DBs: Abhängigkeiten identifizieren und
+Migrationswege bestimmen:
+
+- eBauSO
+- SoLocator Einstellungen
+- QGIS pgservicefile
+- GIS Koordinatoren
+- GRETL-Jenkins Integration
+- Suchindex
+- …
+
+### Konsolidierung der Themen-Konfiguration
+
+- Auflösung der Redundanz von Publisher userFormats und SIMI Dateitypen.
+- Auflösung der Redundanz von Schema-Jobs und Informationen in der JSON-Struktur.
+- Überführung der Sammelthemen in dedizierte Themen.
+- Raster- und Vektordaten im gleichen Thema kombinierbar.
+- Rote Fäden in die Themen migrieren oder sinnvolle Verknüpfung sicherstellen, falls in Next 1.0 noch nicht geschehen.
+
+### GRETL Publisher Zeilenreduktion
+
+- Übertragung der Daten aus dem primären, vollständigen Schema in das abgeleitete, um Spalten reduzierte Schema.
+- Filterung der Zeilen gemäss im Themen-Repository hinterlegtem Filter (SQL oder ilishaper-INI).
+- Integration der Reduktions-Funktionalität in den Publisher.
+- Anpassung des Publishers, um Themen auf Basis des reduzierten DB-Schemas bereitzustellen.
+
+### Datenklassierung publizierter Themen
+
+- Durchführung einer Datenklassierung für migrierte Themen, die im Datenbezug publiziert sind.
+- Überprüfung der Konfiguration auf Übereinstimmung mit der Datenklassierung und ggfs. Anpassung der Konfiguration.
+
+### Publikation bisher nicht publizierter Themen
+
+- Identifikation von in SIMI vorläufig zusammengefassten Themen ("Sammelthemen"). 
+- Abgrenzung der identifizierten Themen, Definition der Themen-Namen und Anlage der Themen-Ordners für betroffene Themen.
+- Durchführung einer Datenklassierung für bisher nicht im Datenbezug publizierte Themen.
+- Erstellung der Themen-Konfiguration mit Spalten- und Zeilenreduktion gemäss Datenklassierung:
+  - ggfs. Schema-Job für das abgeleitete Schema
+  - ggfs. Publikations-Modell und -Job anpassen
+- Datenbezug-Konfiguration
