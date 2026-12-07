@@ -127,9 +127,7 @@ NETL erstellt ein themenübergreifendes JSON mit Datenbeschreibungen (für den D
 
 ### [SZ] Nationale Dateninfrastruktur (bisher geocat.ch)
 
-1:1-Migration nach NETL?
-
-Ablösung durch einen Export nach opendata.swiss (vgl. Datenportal)?
+Geobasisdaten nach Bundesrecht müssen in GM03 (zukünftig eCH-0271) beschrieben werden. Daraus kann man noch keine Lieferung an geocat.ch schliessen. Aber der Kanton muss GM03 für diese Themen bereitstellen. Hier könnte man wahrscheinlich argumentieren (müsste validiert werden), ob das nicht bereits via geodienste.ch geschieht. Wir haben im GeoIG noch die Aussage, dass wir uns möglichst and Bundes-Standards halten sollten.
 
 ### [MP] Jenkins-Pipeline Themen-Rollout
 
