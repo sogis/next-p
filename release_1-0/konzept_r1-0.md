@@ -138,6 +138,9 @@ sodata bleiben bestehen, reduziert auf das App-Deployment? Wird sql2json für di
 Configs abgelöst (ist abhängig von SIMI-DB)?
 Wie umfangreich wären die Doppelspurigkeiten – evtl. nur der Neustart der Pods?
 
+Vergleich Deployment-Pipelines IST vs. SOLL (Entwurf):
+![Vergleich Deployment-Pipelines IST vs. SOLL](images/next_pipeline_aufteilung.svg)
+
 ## Anpassung von Funktionalen Einheiten
 
 Die Ablösung von SIMI bedingt Anpassungen an Komponenten und Tools, welche direkt von SIMI abhängen.
