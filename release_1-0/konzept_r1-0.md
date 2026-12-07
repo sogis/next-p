@@ -77,6 +77,8 @@ Spezifikation, JSON-Schema, SchuBAn?
 
 Gebietseinteilungen? -> Themenübergreifende Konfiguration?
 
+Modellversionierung (replaced-Ordner)?
+
 ### [OJ] Klassen- und Attributbeschreibungen
 
 Ziel ist eine einzige Quelle: die Datenmodelle.
@@ -136,11 +138,6 @@ sodata bleiben bestehen, reduziert auf das App-Deployment? Wird sql2json für di
 Configs abgelöst (ist abhängig von SIMI-DB)?
 Wie umfangreich wären die Doppelspurigkeiten – evtl. nur der Neustart der Pods?
 
-Config-Deployment auf Testumgebung gleich wie Review?
-Config-Deployment auf Basis eines fixierten Repo-Zustands (git-Tag)?
-Müsste der previous-Stand auf S3 ignoriert werden?
-Der Datenstand in der DB muss zum Repo-Zustand passen.
-
 ## Anpassung von Funktionalen Einheiten
 
 Die Ablösung von SIMI bedingt Anpassungen an Komponenten und Tools, welche direkt von SIMI abhängen.
@@ -182,11 +179,11 @@ Evtl. teilweise Übernahme in NETL
 
 ### [SZ] Kartenkatalog
 
-Scheint Stand heute nur aus einem Datenjob zu bestehen, der Daten aus SIMI aufbereitet und in der
-Erfassungs-DB ablegt.
-Genauerer Ist-Zustand muss geklärt werden und eine Dokumentation der funktionalen Einheit erstellt.
-Was muss erledigt werden im Rahmen von Next 1.0 – reicht ein Umschreiben des Datenjobs auf
-Themen-Repository?
+Besprechung SZ & CR am 7.12.2026:\
+Der Datenjob `agi_kartenkatalog` liest aus der SIMI-DB und schreibt einen Katalog in die Erfassungs-DB.
+Die App ist jedoch noch nicht produktiv und es sind grundsätzliche Fragen offen, beispielsweise
+dazu, was und wie wir eigentlich beschreiben wollen. Entscheid: Im Rahmen von Next Release 1.0 ignorieren.\
+Weiterführender Link: [Kartenkatalog-Projekt](https://sogis.openproject.com/projects/task/work_packages/3430)
 
 ## Infrastruktur (Umgebungen)
 
@@ -209,18 +206,27 @@ Ersatz für den SIMI-Schema-Reader:
 
 ### [AS] Entwicklungsumgebung: Integration von NETL
 
+### [CR] Testumgebung: Config Deployment
+
+Config-Deployment auf Testumgebung gleich wie Review?
+Config-Deployment auf Basis eines fixierten Repo-Zustands (git-Tag)?
+Müsste der previous-Stand auf S3 ignoriert werden?
+Der Datenstand in der DB muss zum Repo-Zustand passen.
+
 ## Übergeordnete Arbeiten
 
 Dieses Kapitel beschreibt übergeordnete Arbeiten, die keiner der obigen "architektonischen Ebenen"
 zugeordnet werden können, beispielsweise weil sie organisatorischer Natur sind.
 
-### [SZ] Umgang mit der ÖREB-Infrastruktur
+### [CR] Umgang mit der ÖREB-Infrastruktur
 
-Läuft mit eigenen DBs, Services (WMS, …), Pipelines (?) (Ist-Zustand bestätigen und schriftlich
-festhalten).
-Kann man den ÖREB-Kataster von Next 1.0 ausklammern oder gibt es doch Abhängigkeiten?
-Soll der ÖREB-Kataster künftig weiterhin getrennt von den restlichen Themen betrieben werden,
-technisch und organisatorisch?
+Besprechung SZ & CR am 7.12.2026:\
+Der ÖREB-Kataster ist als App zu verstehen, die auf eigener DB, eigenen Services und mit eigener
+[Deployment-Pipeline](https://jenkins-agi-apps-production.apps.ocp.so.ch/job/agi-oerebv2/job/oereb-web-service/)
+läuft. Die Layerkonfiguration erfolgt direkt durch ein dediziertes QGIS-Projekt und ist vergleichsweise
+statisch. Insoweit ist der ÖREB-Kataster unabhängig von den Umstellungen im Rahmen von Next Release 1.0.
+Die einzige Abhängigkeit ist der in SIMI konfigurierte interne Review-Layer. ToDo @Christa: Umsetzung des
+Review-Layers abklären, evtl. mit Andrea, und beurteilen, ob der Layer problemlos migriert werden kann.
 
 ### [CR] Cutover- und Rollback-Plan
 
