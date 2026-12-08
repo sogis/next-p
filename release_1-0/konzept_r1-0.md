@@ -202,6 +202,14 @@ Dieses Kapitel beschreibt Anpassungen an den verschiedenen Umgebungen:
 Definition des Funktionsumfangs der Entwicklungsumgebung für Release 1.0 und in groben Zügen für
 später (NETL, Datenbezug, QGIS Server, QWC, Tools, ...).
 
+> Zitat
+> blaaaaah\
+> blaaaah
+
+    Zitat
+    blaaaaah\
+    blaaah
+
 Ersatz für den SIMI-Schema-Reader:
 
 - Aspekt 1: Validierung – erledigt künftig NETL
@@ -209,7 +217,7 @@ Ersatz für den SIMI-Schema-Reader:
 
 ### [AS] Entwicklungsumgebung: Integration von NETL
 
-### [CR] Testumgebung: Config Deployment
+### [MP] Testumgebung: Config Deployment
 
 Config-Deployment auf Testumgebung gleich wie Review?
 Config-Deployment auf Basis eines fixierten Repo-Zustands (git-Tag)?
@@ -261,10 +269,9 @@ Releases bedacht werden soll.
 
 ### Review-Umgebung: Aufbau
 
-### Integrationsumgebung: Rückbau
+### [MP] Integrationsumgebung: Rückbau
 
-Abbau der Integrationsumgebung resp. Integrations-DBs: Abhängigkeiten identifizieren und
-Migrationswege bestimmen:
+Abbau der Integrationsumgebung resp. Integrations-DBs? Abhängigkeiten identifizieren wie:
 
 - eBauSO
 - SoLocator Einstellungen
@@ -273,6 +280,10 @@ Migrationswege bestimmen:
 - GRETL-Jenkins Integration
 - Suchindex
 - …
+
+Es gibt Günde, die Integrationsumgebung beizubehalten:
+- Fachapplikationen (eBau, BauGK, ArtPlus, ...)
+- neue Softwareversionen im "normalen" Betrieb testen
 
 ### Konsolidierung der Themen-Konfiguration
 
