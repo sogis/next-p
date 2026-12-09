@@ -110,22 +110,28 @@ Erfassung)?
 
 Methodik, PoC
 
+ÖREB-Review-Layer: ist daran irgendetwas speziell abgesehen von der Datenquelle (DB) oereb_v2?
+
 ## Themen-Konfiguration: ETL und Deployment
 
 Dieses Kapitel behandelt die Transformation von Themen-Konfiguration in Komponenten-Konfiguration
 und wie diese auf Komponenten aktiviert wird.
 
-### [CR] NETL-Funktionalität: Integration und Validierung
+### [CR] NETL: Integration und Validierung
 
 tbd
 
-### [OJ] NETL-Funktionalität: Komponenten-Konfiguration
+### [OJ] NETL: Komponenten-Konfiguration
 
 Suchindex: Bisher GRETL-Job auf SIMI-View; neu GRETL-Job auf NETL-Ausgabe? Direkt NETL?
 
 NETL erstellt ein themenübergreifendes JSON mit Datenbeschreibungen (für den Datenbezug). Ablage des JSONs?
 
-### [OJ] NETL-Image
+### [OJ] NETL: Schnittstelle
+
+Damit die Themen-Rollout-Pipeline konzipiert werden kann, muss bekannt sein, wie NETL angesprochen wird: Aufruf, Output. Vgl. next_pipeline_aufteilung.svg unter [Jenkins-Pipeline Themen-Rollout](#mp-jenkins-pipeline-themen-rollout).
+
+### [OJ] NETL: Image
 
 ### [SZ] Nationale Dateninfrastruktur (bisher geocat.ch)
 
@@ -197,10 +203,10 @@ Dieses Kapitel beschreibt Anpassungen an den verschiedenen Umgebungen:
 - Testumgebung
 - Entwicklungsumgebung
 
-### [OJ] Spezifikation Entwicklungsumgebung
+### [OJ] Entwicklungsumgebung: Anforderungen
 
-Definition des Funktionsumfangs der Entwicklungsumgebung für Release 1.0 und in groben Zügen für
-später (NETL, Datenbezug, QGIS Server, QWC, Tools, ...).
+Definition des gewünschten Funktionsumfangs der Entwicklungsumgebung für Release 1.0 (+/- NETL) und in
+groben Zügen für später (Datenbezug, QGIS Server, QWC, sonstiges).
 
 Ersatz für den SIMI-Schema-Reader:
 
@@ -216,6 +222,11 @@ Config-Deployment auf Basis eines fixierten Repo-Zustands (git-Tag)?
 Müsste der previous-Stand auf S3 ignoriert werden?
 Der Datenstand in der DB muss zum Repo-Zustand passen.
 
+### [CR] Integrationsumgebung: Betrieb mit Themen-Rollout
+
+Klärung der Frage, was es für das Themen-Rollout bedeutet, wenn die Integrationsumgebung bzw. -DB
+weiterbetrieben wird.
+
 ## Übergeordnete Arbeiten
 
 Dieses Kapitel beschreibt übergeordnete Arbeiten, die keiner der obigen "architektonischen Ebenen"
@@ -228,8 +239,8 @@ Der ÖREB-Kataster ist als App zu verstehen, die auf eigener DB, eigenen Service
 [Deployment-Pipeline](https://jenkins-agi-apps-production.apps.ocp.so.ch/job/agi-oerebv2/job/oereb-web-service/)
 läuft. Die Layerkonfiguration erfolgt direkt durch ein dediziertes QGIS-Projekt und ist vergleichsweise
 statisch. Insoweit ist der ÖREB-Kataster unabhängig von den Umstellungen im Rahmen von Next Release 1.0.
-Die einzige Abhängigkeit ist der in SIMI konfigurierte interne Review-Layer. ToDo @Christa: Umsetzung des
-Review-Layers abklären, evtl. mit Andrea, und beurteilen, ob der Layer problemlos migriert werden kann.
+Die einzige Abhängigkeit ist der in SIMI konfigurierte interne Review-Layer. @CR: Im Rahmen des Konzepts
+für die Themen-Migration abklären, ob diese gleich wie alle anderen Themen behandelt werden können.
 
 ### [CR] Cutover- und Rollback-Plan
 
