@@ -202,11 +202,18 @@ Dieses Kapitel beschreibt Anpassungen an den verschiedenen Umgebungen:
 Definition des Funktionsumfangs der Entwicklungsumgebung für Release 1.0 und in groben Zügen für
 später (NETL, Datenbezug, QGIS Server, QWC, Tools, ...).
 
-> Zitat
+<mark>Textmarker</mark>
+
+> [!CAUTION]
+> **Github Alert** (NOTE, TIP, WARNING etc):
+> blaaaaah\
+> blaaah
+
+> **Zitat**:
 > blaaaaah\
 > blaaaah
 
-    Zitat
+    **Codeblock:**
     blaaaaah\
     blaaah
 
