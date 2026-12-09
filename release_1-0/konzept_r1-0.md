@@ -98,8 +98,8 @@ Problematisch am Modell als Quelle: objektrelational, Beispiel Vererbung – wie
 
 Lösungsidee: Kommentar referenzieren im JSON.
 Könnte der Schema-Reader-Ersatz übernehmen und für den Themenintegrator ein
-Template vorausfüllen (das kann auch ein standalone SQL-Query sein) (wird definiert in [Spezifikation
-Entwicklungsumgebung](#spezifikation-entwicklungsumgebung)).
+Template vorausfüllen (das kann auch ein standalone SQL-Query sein) (wird definiert in
+[Entwicklungsumgebung: Anforderungen](#oj-entwicklungsumgebung-anforderungen)).
 Weniger schön: Kommentar im JSON, Modell ohne Kommentare.
 
 Abbildung von Kommentaren im Modell: Titel und Keywords als Metaattribut, aber Attributkommentare
