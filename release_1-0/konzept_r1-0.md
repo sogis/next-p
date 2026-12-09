@@ -202,14 +202,6 @@ Dieses Kapitel beschreibt Anpassungen an den verschiedenen Umgebungen:
 Definition des Funktionsumfangs der Entwicklungsumgebung für Release 1.0 und in groben Zügen für
 später (NETL, Datenbezug, QGIS Server, QWC, Tools, ...).
 
-> Zitat
-> blaaaaah\
-> blaaaah
-
-    Zitat
-    blaaaaah\
-    blaaah
-
 Ersatz für den SIMI-Schema-Reader:
 
 - Aspekt 1: Validierung – erledigt künftig NETL
