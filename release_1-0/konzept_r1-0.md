@@ -79,7 +79,7 @@ Gebietseinteilungen? -> Themenübergreifende Konfiguration?
 
 Modellversionierung (replaced-Ordner)?
 
-### [OJ] Klassen- und Attributbeschreibungen
+#### [OJ] Klassen- und Attributbeschreibungen
 
 Ziel ist eine einzige Quelle: die Datenmodelle.
 
@@ -93,14 +93,15 @@ Wo man diese Kommentare braucht:
 - Attributbeschreibung für Datenbeschreibung (für Datenbezug)
 - Klassenbeschreibung auch im WGC (Layer)
 
-Problematisch am Modell als Quelle: objektrelational, Beispiel Vererbung – wie werden Kommentare
+Problematisch am Modell als Quelle: objektrelational (Beispiel Vererbung) – wie werden Kommentare
 übernommen?
 
-Lösungsidee: Kommentar referenzieren im JSON.
+Besprechung 1.12.2026 OJ, SZ & CR:
+INTERLIS-Kommentar referenzieren im JSON.
 Könnte der Schema-Reader-Ersatz übernehmen und für den Themenintegrator ein
 Template vorausfüllen (das kann auch ein standalone SQL-Query sein) (wird definiert in
 [Entwicklungsumgebung: Anforderungen](#oj-entwicklungsumgebung-anforderungen)).
-Weniger schön: Kommentar im JSON, Modell ohne Kommentare.
+Diese Lösung wird bevorzugt gegenüber: Kommentar im JSON, Modell ohne Kommentare.
 
 Abbildung von Kommentaren im Modell: Titel und Keywords als Metaattribut, aber Attributkommentare
 als Kommentare, damit sie via ili2pg/ModelBaker im Erfassungsformular landen ("Edge-Case"
@@ -156,16 +157,29 @@ Zudem wird der Datenbezug neu mit einer XTF-Datei konfiguriert.
 
 Publikationsdatum neu in Edit-DB persistiert anstatt SIMI.
 
-JSON-Datenbeschreibung: Das jeweilige Thema wird vom Publisher aus einem themenübergreifenden JSON
+**Publikationsdatum und Datenbeschreibung**
+
+Idee 1: Das jeweilige Thema wird vom Publisher aus einem themenübergreifenden JSON
 extrahiert (von NETL bereitgestellt) und auf der Dateiablage abgelegt und archiviert. Dieser Ablauf
 hat zur Folge, dass das Publikationsdatum in der Datenbeschreibung bis zu 24h hinterherhinkt (NETL
-schreibt beim nächtlichen Rollout ein globales JSON mit den zu diesem Zeitpunkt aktuellen Publikationsdaten).
-Alternativ könnte der Publisher zur Laufzeit das Publikationsdatum anreichern. Hier müssen Aufwand und
-Ertrag abgewogen werden.
+schreibt beim nächtlichen Rollout ein globales JSON mit den zu diesem Zeitpunkt aktuellen
+Publikationsdaten). Alternativ könnte der Publisher zur Laufzeit das Publikationsdatum anreichern.
+Hier müssen Aufwand und Ertrag abgewogen werden.
+
+```
+NETL (Datenbeschreibung) -> Publisher ("Schnitz") -> files.geo.so.ch
+                            Publisher (Publikationsdatum) -> Edit-DB -> NETL (Datenbeschreibung) -> ...
+```
+
+Idee 2: Die Layerinformationen aus dem Themen-Repo genügen für die meisten Komponenten als
+Datenbeschreibung. Nur der Datenbezug benötigt mehr. Diese Informationen könnte der Datenbezug aus
+dem INTERLIS-Datenmodell beziehen. Vorbild: Die Word-Ausgabe des INTERLIS-Editors.
+
+**Publikationsdatum in der Review-Umgebung**
 
 Auf der Integrations-/Preview-Umgebung gibt es kein Publikationsdatum - bisher hat der
-Layer-Rollout-Job "künstliche" Publikationsdaten geschrieben, damit die Datensuche etwas anzeigt
-(?). Wie lösen ohne Layer-Rollout? Soll die Datensuche nicht filtern auf der Review-Umgebung?
+Layer-Rollout-Job "künstliche" Publikationsdaten geschrieben, damit die Datensuche etwas anzeigt.
+Wie lösen ohne Layer-Rollout? Soll die Datensuche nicht filtern auf der Review-Umgebung?
 
 ### [SZ] Datenbezug
 
