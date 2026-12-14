@@ -1,0 +1,1 @@
+Goal of this folder's content is prototyping the PostgreSQL query returning the tables and columns of the data tables in an ili2db-generated schema, together with the reference to the defining INTERLIS class and attribute for each table or column.

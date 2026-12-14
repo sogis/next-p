@@ -1,0 +1,71 @@
+[
+    {
+        "title": "Projektierte Abbaustellen",
+        "identifier": "ch.so.afu.abbaustellen_proj",
+        "whereclause_": "state = 'projected'",
+        "fi_config": [
+            {
+                "type": "tablecell",
+                "column_ref": "hoehe",
+                "alias": "Höhe [m]"
+            },
+            {
+                "type": "tablerow",
+                "alias_tpl": "{{ 'Adresse' }}",
+                "value_tpl": "{{ strasse ~ ' ' ~ hausnummer ~ ', ' ~ plz ~ ' ' ~ ort  }}",
+                "column_refs": [
+                    "plz",
+                    "ort",
+                    "strasse",
+                    "hausnummer"
+                ]
+            },
+            {
+                "type": "divider"
+            },
+            {
+                "type": "listcell",
+                "column_ref": "kostentraeger",
+                "json_attributes": [
+                    {
+                        "value_ref": "sap_nr",
+                        "_alias": "SAP Nummer"
+                    },
+                    {
+                        "value_ref": "gde",
+                        "_alias": "Gemeindename"
+                    },
+                    {
+                        "value_ref": "signed",
+                        "_alias": "Vertragsabschluss",
+                        "_format_as": "date"
+                    }
+                ],
+                "group_alias": "Kostenträger"
+            },
+            {
+                "type": "listrow",
+                "column_ref": "adressen",
+                "json_attributes": [
+                    {
+                        "value_tpl": "{{ strasse ~ ' ' ~ hausnummer }}",
+                        "_alias_tpl": "{{ 'Strasse / Nr' }}"
+                    },
+                    {
+                        "value_tpl": "{{ plz ~ ' ' ~ ort }}",
+                        "_alias_tpl": "{{ 'PLZ / Ort' }}"
+                    }
+                ],
+                "_group_alias": "Adressen"
+            }
+        ]
+    },
+    {
+        "title": "Bewilligte Abbaustellen",
+        "identifier": "ch.so.afu.abbaustellen",
+        "whereclause_": "state = 'accepted'",
+        "fi_config": [
+            "..."
+        ]
+    }
+]

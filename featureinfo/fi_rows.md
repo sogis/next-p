@@ -1,5 +1,29 @@
 # Konfigurations-Json der Featureinfo Ausgabe
 
+## Todo
+
+* Erfragen, ob und wie die Featureclass in GetProjectsettings vorkommt
+* Spezifikation umgestalten in Abschnitte mit jeweils
+    * Quellattributaufbau
+    * Konfiguration
+    * Gerenderte Zeile
+
+
+### Berücksichtigen: Umgang mit den unterschiedlichen Bezeichnungen
+
+Beim Layer:
+
+* Name - Identifier
+* Title - Alias
+
+Benennung von Template übernehmen als "template"
+
+
+Beim Attribut:
+
+* 
+ 
+
 ## "Zeilenorientierte" Konfiguration und Rendering
 
 Neu ist das Rendering der Featureinfoausgabe "zeilenorientiert" mit unterschiedlichen Zeilentypen aufgebaut.
@@ -70,11 +94,10 @@ Konfiguriert die Darstellung einer einzelnen Spalte mit "normalen" Inhalt. Dies 
 ```json
 {
     "type":"tablecell",
-    "column_rev":"hoehe",
+    "column_ref":"hoehe",
     "alias":"Höhe [m]"
 }
 ```
-
 #### Tablerow
 
 Konfiguriert die Ausgabe basierend auf einer oder mehrerer "normaler" Spalten der gleichen Zeile mittels Template.
@@ -84,11 +107,11 @@ Konfiguriert die Ausgabe basierend auf einer oder mehrerer "normaler" Spalten de
     "type":"tablerow",
     "alias_tpl":"{{ 'Adresse' }}",
     "value_tpl":"{{ strasse ~ ' ' ~ hausnummer ~ ', ' ~ plz ~ ' ' ~ ort  }}",
-    "column_revs": ["plz","ort","strasse","hausnummer"]
+    "column_refs": ["plz","ort","strasse","hausnummer"]
 }
 ```
 
-Mit dem Attribut `column_revs` wird in der deployment pipeline sichergestellt, dass die referenzierten Attribute in der Datenquelle auch effektiv existieren.
+Mit dem Attribut `column_refs` wird in der deployment pipeline sichergestellt, dass die referenzierten Attribute in der Datenquelle auch effektiv existieren.
 
 Bei einer Schemaänderung mit Spaltenumbenennung von "hausnummer" auf "hnr" bricht die Pipeline ab, da "hausnummer" in der Quelle nach der Spaltenumbenennung nicht mehr vorhanden ist.
 
@@ -109,18 +132,18 @@ Simple Konfiguration, mit welcher ausgewählte Json-Attribute dargestellt werden
 ```json
 {
     "type":"listcell",
-    "column_rev":"kostentraeger",
+    "column_ref":"kostentraeger",
     "json_attributes":[
         {
-            "value_rev":"sap_nr",
+            "value_ref":"sap_nr",
             "_alias":"SAP Nummer",
         },
         {
-            "value_rev":"gde",
+            "value_ref":"gde",
             "_alias":"Gemeindename",
         },
         {
-            "value_rev":"signed",
+            "value_ref":"signed",
             "_alias":"Vertragsabschluss",
             "_format_as":"date"
         },
@@ -141,7 +164,7 @@ derselben Json-Row zu neuen "virtuellen" Attributen zu kombinieren, und diese au
 ```json
 {
     "type":"listrow",
-    "column_rev":"adressen",
+    "column_ref":"adressen",
     "json_attributes":[
         {
             "value_tpl":"{{ strasse ~ ' ' ~ hausnummer }}",
@@ -169,7 +192,7 @@ Mit dem folgenden Json wird ein Divider konfiguriert:
 ## Fragen
 
 * Wie gestalten, damit keine Umformatierungen während copy/paste zwischen Templatedesign-Webanwendung und den Konfigurations-Jsons notwendig sind?
-* Die manuelle Nachführung von column_revs ist fehleranfällig. Gibt es in der Webanwendung Möglichkeiten, die im template referenzierten Spalten automatisch zu identifizieren?
+* Die manuelle Nachführung von column_refs ist fehleranfällig. Gibt es in der Webanwendung Möglichkeiten, die im template referenzierten Spalten automatisch zu identifizieren?
 * Wie erfogt das Templatedesign bei Facadelayern?
 * Vertiefung bezüglich der notwendigen Kennung der entstehenden virtuellen Attribute:
     * Wo genau sind diese zwingend?

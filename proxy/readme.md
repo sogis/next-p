@@ -12,8 +12,6 @@ Zugriff lesend und schreibend für unterschiedliche Benutzer auf das User-API:
 * Writer: Hat schreibenden Zugriff auf die User-API
 * Other: Hat keinen Zugriff auf die User-API
 
-
-
 ## Prototyp ausführen
 
 ## Docker starten

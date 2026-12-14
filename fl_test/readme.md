@@ -11,10 +11,25 @@ Installation von QGIS Desktop und Server (nightly) auf WSL zur Konfiguration der
 
 Testdaten: MOpublic-Daten der Stadt Olten, als geopackage "2581.ch.so.agi.av.mopublic.gpkg" im versteckten Verzeichnis ".data" abzulegen (Nicht eingecheckt).
 
-Starten des Dev QGIS Server:
+### Starten des Dev QGIS Server:
 
         qgis_mapserver -p /home/bjsvwjek/code/next-p/fl_test/vermess.qgs
 
+## WMS Requests
+
+### GetFeatureinfo auf den Facadelayer "verm" 
+
+#### Default format
+
+http://localhost:8000/cgi-bin/qgis_mapserv.fcgi?MAP=vermess.qgs&SERVICE=WMS&VERSION=1.3.0&REQUEST=GetFeatureInfo&BBOX=2632685.39972174726426601%2C1243315.37617722619324923%2C2636149.62810359615832567%2C1245489.20430222619324923&CRS=EPSG%3A2056&WIDTH=1396&HEIGHT=876&LAYERS=vermess&STYLES=&FORMAT=image%2Fpng&QUERY_LAYERS=vermess&I=796&J=469
+
+#### INFO_FORMAT application/json
+
+http://localhost:8000/cgi-bin/qgis_mapserv.fcgi?MAP=vermess.qgs&SERVICE=WMS&VERSION=1.3.0&REQUEST=GetFeatureInfo&BBOX=2632685.39972174726426601%2C1243315.37617722619324923%2C2636149.62810359615832567%2C1245489.20430222619324923&CRS=EPSG%3A2056&WIDTH=1396&HEIGHT=876&LAYERS=vermess&STYLES=&FORMAT=image%2Fpng&QUERY_LAYERS=vermess&I=796&J=469&INFO_FORMAT=application/json
+
+### GetCapabilities 
+
+http://localhost:8000/cgi-bin/qgis_mapserv.fcgi?MAP=vermess.qgs&SERVICE=WMS&VERSION=1.3.0&REQUEST=GetCapabilities
 
 ## Testfälle Facadelayer
 
