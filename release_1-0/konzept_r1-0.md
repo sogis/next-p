@@ -138,6 +138,11 @@ Damit die Themen-Rollout-Pipeline konzipiert werden kann, muss bekannt sein, wie
 
 Geobasisdaten nach Bundesrecht müssen in GM03 (zukünftig eCH-0271) beschrieben werden. Daraus kann man noch keine Lieferung an geocat.ch schliessen. Aber der Kanton muss GM03 für diese Themen bereitstellen. Hier könnte man wahrscheinlich argumentieren (müsste validiert werden), ob das nicht bereits via geodienste.ch geschieht. Wir haben im GeoIG noch die Aussage, dass wir uns möglichst and Bundes-Standards halten sollten.
 
+Besprechung OJ, SZ & CR am 16.12.2026:\
+Wir bleiben bei der Datenlieferung an geocat.ch, damit wir uns sicher an die Standards halten und weil
+geocat für Geodaten optimiert ist. Der Export wird jedoch niederprioritär realisiert und kann notfalls
+auch für eine Weile ausgesetzt werden. Umsetzung durch Stefan, vorausschtlich als Teil von NETL.
+
 ### [MP] Jenkins-Pipeline Themen-Rollout
 
 Wird das App-Deployment vom Themen-Rollout getrennt, d.h. die alten Pipelines WebGISClient und
