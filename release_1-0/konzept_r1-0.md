@@ -179,15 +179,19 @@ NETL (Datenbeschreibung) -> Publisher ("Schnitz") -> files.geo.so.ch
                             Publisher (Publikationsdatum) -> Edit-DB -> NETL (Datenbeschreibung) -> ...
 ```
 
-Idee 2: Die Layerinformationen aus dem Themen-Repo genügen für die meisten Komponenten als
+Besprechung OJ, SZ & CR am 16.12.2026:\
+Folgende Idee wurde angenommen: Die Layerinformationen aus dem Themen-Repo genügen für die meisten Komponenten als
 Datenbeschreibung. Nur der Datenbezug benötigt mehr. Diese Informationen könnte der Datenbezug aus
 dem INTERLIS-Datenmodell beziehen. Vorbild: Die Word-Ausgabe des INTERLIS-Editors.
 
-**Publikationsdatum in der Review-Umgebung**
+**Publikationsdaten, die nicht vom Publisher geschrieben werden**
 
 Auf der Integrations-/Preview-Umgebung gibt es kein Publikationsdatum - bisher hat der
 Layer-Rollout-Job "künstliche" Publikationsdaten geschrieben, damit die Datensuche etwas anzeigt.
 Wie lösen ohne Layer-Rollout? Soll die Datensuche nicht filtern auf der Review-Umgebung?
+
+Das Problem, dass das Publikationsdatum nicht vom Publisher kommt, muss auch für Rasterdaten gelöst
+werden. Vermutlich wird sich der Themenintegrator händisch darum kümmern.
 
 ### [SZ] Datenbezug
 
