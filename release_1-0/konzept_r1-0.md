@@ -180,9 +180,9 @@ NETL (Datenbeschreibung) -> Publisher ("Schnitz") -> files.geo.so.ch
 ```
 
 Besprechung OJ, SZ & CR am 16.12.2026:\
-Folgende Idee wurde angenommen: Die Layerinformationen aus dem Themen-Repo genügen für die meisten Komponenten als
-Datenbeschreibung. Nur der Datenbezug benötigt mehr. Diese Informationen könnte der Datenbezug aus
-dem INTERLIS-Datenmodell beziehen. Vorbild: Die Word-Ausgabe des INTERLIS-Editors.
+Folgende Idee wurde angenommen: Die Layerinformationen aus dem Themen-Repo genügen für die meisten Komponenten
+als Datenbeschreibung. Nur der Datenbezug benötigt mehr (Attributbeschreibungen). Diese Informationen könnte der
+Datenbezug aus dem INTERLIS-Datenmodell beziehen. Vorbild: Die Word-Ausgabe des INTERLIS-Editors.
 
 **Publikationsdaten, die nicht vom Publisher geschrieben werden**
 
