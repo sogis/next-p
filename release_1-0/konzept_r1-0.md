@@ -143,7 +143,8 @@ Wir bleiben bei der Datenlieferung an geocat.ch, damit wir uns sicher an die Sta
 geocat für Geodaten optimiert ist. Der Export wird jedoch niederprioritär realisiert und kann notfalls
 auch für eine Weile ausgesetzt werden. Umsetzung durch Stefan, voraussichtlich als Teil von NETL.
 Umsetzungsvarianten: Wie bisher XML-Templating mit Prüfung gegen das XSD oder über ein globales XTF mit
-Prüfung gegen das INTERLIS-Modell, je nach Unterstützung durch geocat zum Zeitpunkt der Umsetzung.
+Prüfung gegen das [INTERLIS-Modell](https://models.interlis.ch/geocat.ch/), je nach Unterstützung durch
+geocat zum Zeitpunkt der Umsetzung.
 
 ### [MP] Jenkins-Pipeline Themen-Rollout
 
