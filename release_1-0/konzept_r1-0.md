@@ -144,7 +144,7 @@ geocat für Geodaten optimiert ist. Der Export wird jedoch niederprioritär real
 auch für eine Weile ausgesetzt werden. Umsetzung durch Stefan, voraussichtlich als Teil von NETL.
 Umsetzungsvarianten: Wie bisher XML-Templating mit Prüfung gegen das XSD oder über ein globales XTF mit
 Prüfung gegen das [INTERLIS-Modell](https://models.interlis.ch/geocat.ch/), je nach Unterstützung durch
-geocat zum Zeitpunkt der Umsetzung.
+geocat zum Zeitpunkt der Umsetzung. XTF Umsetzungsvarianten: Mittels ili2db oder ebenfalls via templating.
 
 ### [MP] Jenkins-Pipeline Themen-Rollout
 
@@ -183,6 +183,8 @@ Besprechung OJ, SZ & CR am 16.12.2026:\
 Folgende Idee wurde angenommen: Die Layerinformationen aus dem Themen-Repo genügen für die meisten Komponenten
 als Datenbeschreibung. Nur der Datenbezug benötigt mehr (Attributbeschreibungen). Diese Informationen könnte der
 Datenbezug aus dem INTERLIS-Datenmodell beziehen. Vorbild: Die Word-Ausgabe des INTERLIS-Editors.
+Subvariante: Erweiterung des Model Browser mit einer Datenbeschreibung. Verweis von data.geo.so.ch auf
+den Modelbrowser.
 
 **Publikationsdaten, die nicht vom Publisher geschrieben werden**
 
