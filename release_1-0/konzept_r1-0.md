@@ -245,6 +245,11 @@ Ersatz für den SIMI-Schema-Reader:
 
 ### [MP] Testumgebung: Config Deployment
 
+Für die Testumgebung wird das Config-Deployment manuell angestossen.
+Zu einem Zeitpunkt x kann man dann das Deployment des gewünschten Config Stand (ausschliesslich aus git Themenrepo) anstossen.
+Der previous-Stand auf S3 kann auf der Testumgebung ignoriert werden.
+Damit ein Config Stand auf der Testumgebung fehlerfrei funktioniert muss auch der Datenstand der pub und edit DB dazu passen.
+Idealerweise wird die Test-DB dann auf den Stand der Review oder der Prod Umgebung gesetzt.
 Config-Deployment auf Testumgebung gleich wie Review?
 Config-Deployment auf Basis eines fixierten Repo-Zustands (git-Tag)?
 Müsste der previous-Stand auf S3 ignoriert werden?
@@ -302,6 +307,44 @@ Releases bedacht werden soll.
 
 ### [MP] Integrationsumgebung: Rückbau
 
+Kapitel 4.1. "Die einleitend beschriebenen Zwecke der Integration bleiben mit der Review-Umgebung
+ausdrücklich erhalten."
+
+Das gilt für den dritten Punkt (Der Betrieb nutzt die Integration als «Testumgebung 2». Neue Versionen der GDI Komponenten
+werden als Zwischenschritt zwischen Test und Produktion auf der Integration deployt, um «durch die Verwendung der Themenintegratoren» eventuelle weitere Fehler ausserhalb der vom Testprotokoll abgedeckten Testfälle aufdecken zu
+können.) ohne Integrations-DB nicht wirklich. 
+
+**Gründe:**
+
+- Integrationsumgebung ist die preProd Umgebung. Das bedeutet für externe Fachapplikationen, dass sie sich hier auf einen stabilen Betrieb verlassen können, der praktisch zu 100% der Prod Umgebung entspricht.
+- externe Fachapplikationen (BauGk, SEin App, UPlus, eBauSo) verbinden ihre Testumgebung auf unsere Integrationsumgebung. Die Kommunikation erfolgt dabei via Data Service oder CCC-Schnittstelle.
+- Im CCC-Service erfolgt die Konfiguration über Kartenebenen respektive Datasets. Anpassungen am Datenmodell werden heute zunächst auf der Integrationsumgebung vollzogen und können dann in der Testumgebung der Fachapplikation getestet werden.
+- Im Data Service gilt dasselbe. Die Fachapplikation spricht die entsprechenden Datasets auf der Integrationsumgebung an.
+- Das Problem sind vor allem Tests in den Fachapplikationen, von denen wir "nichts" wissen. Aber auch Anpassungen am CCC-Service müssen zunächst mit den Testinstanzen der Fachapplikationen getestet werden.
+
+   => Man muss die Testumgebung der Fachapplikation nutzen können, ohne das man Angst haben muss etwas an den produktiven Daten zu verändern.
+
+   => dafür gibt es folgende Varianten:
+   * ständiges Test Schema auf der Review Umgebung. Würde allerdings ein ständiges "in_review: true" für das zugehörige Thema voraussetzen? => fehleranfällig!
+   * Review Umgebung zeigt auf das DB Schema in der Integrations-DB => selektiv für einzelne Themen nicht sinnvoll.
+- Die Integrations-DB spielt auch für das AGI als preProd Umgebung eine wichtige Rolle. Vor dem Ausrollen neuer Versionen des Web GIS Client und auch der Datenbank werden hier wichtige "Real Life" Tests durchgeführt. Durch die tägliche Nutzung der Integrationsumgebung im Erfassungs- und Publikationsprozess können neue Versionen hier vor dem Rollout auf Produktion nochmals ausgiebig getestet werden. Auf die äusserst wertvollen Erkenntnisse aus diesen preProd Tests kann eigentlich nicht verzichtet werden (=> Qualitätsverschlechterung). Automatisierte Tests können die Erkenntnisse aus dieser Testphase nur bedingt ersetzen.
+Teilweise kommt es in neuen Versionen des Web GIS Clients auch zu Schemaanpassungen an den Config-Dateien. Was Anpassungen an der Ableitung der Komponenten-Konfiguration bedingt und möglicherweise auch den den Themenkonfigurationen.
+
+**Lösungsansätze**
+- Testfenster in denen ausgewählte Nutzer bereits auf der Integrationsumgebung (Review) arbeiten. Setzt voraus, dass diese dort die aktuellen Daten zur Verfügung haben => Das ist vor allem bei neuen DB Versionen nicht wirklich machbar.
+- Die Review Umgebung für eine Testphase auf die Integrations-DB umhängen => Funktioniert nicht wirklich, da dies den Standardprozess verändern würde oder voraussetzen würde, dass über einen bestimmten Zeitraum keine Themenanpassungen vorgenommen werden können. Das will man aber sicher nicht und würde entsprechend natürlich auch die Nutzung der Review Umgebung entsprechend wieder reduzieren.
+- Temporär eine vierte Umgebung zum Testen und Aufruf zum Testen dort. => Hoher Aufwand und das Testen wäre nicht annähernd so effektiv, wie im Alltagsbetrieb ("Testet gut" funktioniert leider nur selten).
+- Review Umgebung hängt dauerhaft an Integrations-DB
+  * Variante A bei der Datenmigration vom alten in das neue Schema wird auch gleich noch das Schema auf Prod migriert.
+  * Variante B irgendeine Art von automatisiertem Abgleich von Prod und Integrations-DB (Replikation (=> neues Betriebsobjekt), Schemajob schreibt auf zwei Umgebungen (unschön, geht das überhaupt?).
+
+**Thoughts**
+- Derzeit haben wir quasi überall durchgängig die Umgebungen Test, Integration und Prod. Wenn man jetzt  jetzt in unterschiedlichen Applikationen unterschiedliche Umgebungen hat nimmt der Aufwand für den Betrieb zu (Sonderregelungen) und das Verständnis der Umgebungen ab (welche Applikation zeigt jetzt wohin?). Durcheinander und "Unfälle" sind vorprogrammiert.
+
+- Was würde sich explizit am Prozess ändern, wenn wir die Integrations-DB beibehalten würden?
+Wenn ich den ganzen Prozess richtig verstanden habe, dann muss doch bei Schemaänderungen ohnehin vor (oder nach?) dem Rollout noch manuell die Datenmigration durchgeführt werden. Dann könnte man doch hier einfach noch den Schritt Schema erstellen ergänzen? Durch die Eigenverantwortung der Themenintegratoren für "ihr" Rollout ist die Situation doch eine ganz andere als bisher, als sie irgendwann die Anpassung abgeschlossen haben und dann evtl. vergessen haben, dass beim Layer Rollout diese Schemaanpassung auch noch auf Prod (von mir) nachgezogen werden muss => sprich das Hauptargument, die Fehleranfälligkeit nimmt ab, sehe ich hier eigentlich nicht mehr. Und auch das Argument aufwändig sehe ich eigentlich nicht, dass es gerade mal ein zusätzlicher Schritt im Prozess notwendig ist, gleichzeitig der Betrieb aber einheitlicher und klarer ist, sowie das Fehlerrisiko im Betrieb abnimmt (geringer bleibt).
+
+- 
 Abbau der Integrationsumgebung resp. Integrations-DBs? Abhängigkeiten identifizieren wie:
 
 - eBauSO
