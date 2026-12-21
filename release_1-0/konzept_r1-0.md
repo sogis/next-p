@@ -317,7 +317,7 @@ können.) ohne Integrations-DB nicht wirklich.
 **Gründe:**
 
 - Integrationsumgebung ist die preProd Umgebung. Das bedeutet für externe Fachapplikationen, dass sie sich hier auf einen stabilen Betrieb verlassen können, der praktisch zu 100% der Prod Umgebung entspricht.
-- externe Fachapplikationen (BauGk, SEin App, UPlus, eBauSo) verbinden ihre Testumgebung auf unsere Integrationsumgebung. Die Kommunikation erfolgt dabei via Data Service oder CCC-Schnittstelle.
+- externe Fachapplikationen (BauGk, SEin App, UPlus, eBauSo, Sobau) verbinden ihre Testumgebung auf unsere Integrationsumgebung. Die Kommunikation erfolgt dabei via Data Service oder CCC-Schnittstelle.
 - Im CCC-Service erfolgt die Konfiguration über Kartenebenen respektive Datasets. Anpassungen am Datenmodell werden heute zunächst auf der Integrationsumgebung vollzogen und können dann in der Testumgebung der Fachapplikation getestet werden.
 - Im Data Service gilt dasselbe. Die Fachapplikation spricht die entsprechenden Datasets auf der Integrationsumgebung an.
 - Das Problem sind vor allem Tests in den Fachapplikationen, von denen wir "nichts" wissen. Aber auch Anpassungen am CCC-Service müssen zunächst mit den Testinstanzen der Fachapplikationen getestet werden.
