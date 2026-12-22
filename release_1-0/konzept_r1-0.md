@@ -231,6 +231,20 @@ Dieses Kapitel beschreibt Anpassungen an den verschiedenen Umgebungen:
 - Testumgebung
 - Entwicklungsumgebung
 
+### [CR] Integrations-DB beibehalten oder abbauen?
+
+Der wesentliche Unterschied zwischen der heutigen Integrationsumgebung und der künftigen Review-Umgebung ist die dedizierte DB. Was bedeutet ihr Wegfall für Betrieb und Themenintegration konkret?
+
+| | Pain | Gain |
+|---|---|---|
+| **Beibehaltung Int-DB** | • Datentransfer Prod -> Int als Voraussetzung für Review (lösen durch netl copy Ausbau?)<br>• Risiko, dass das prod. Schema vergessen geht (mit Themen-Rollout anstatt Layer-Rollout kleineres organisatorisches Risiko; NETL fängt den Fehler in der Vorprüfung ab)<br>• Erneute Kontrolle nach Produktivsetzung (höheres Risiko, dass etwas anders ist) | • Systematisches (potenziell schreibendes) Pre-Prod-Testing<br>• "Stabile" Test-Server-Umgebung für Themenintegratoren und 3rd parties |
+| **Abbau Int-DB** | • Review direkt auf produktiven Daten: Kein systematisches (potenziell schreibendes) Pre-Prod-Testing (\*)<br>• Keine "stabile" Test-Server-Umgebung für Themenintegratoren und 3rd parties (\*)<br>• Mehr Nutzungskonflikte auf einziger Test-Server-Umgebung (Betrieb, Themenintegratoren, GIS-Koordinatoren, Fachapplikationen)<br>• Kein by-the-way Testing einer neuen DBMS-Version möglich | • Review direkt auf produktiven Daten: Nur selten Datentransfer Prod -> Test nötig<br>• Nahtlose Produktivsetzung, weniger "Reibung" im Workflow und potenzielle Inkonsistenzen |
+
+(\*) Lösung: Test müsste stabiler gehalten werden und dafür Dev ausgebaut; Ausbau von Dev ist ohnehin vorgesehen, längerfristig.
+
+Besprechung OJ, MP & CR am 22.12.2026:\
+Alle Nutzergruppen (Betrieb, Themenintegration, Fachapplikationen) haben Bedarf für eine "stabile" Test-Serverumgebung inklusive dedizierte DB. Die Kernfrage lautet, ob die lokale Entwicklungsumgebung so ausgebaut werden kann, dass der Betrieb das Softwaretesting weitgehend auf diese auslagern kann, so dass die Testumgebung relativ stabil gehalten werden könnte. Beschluss: Anforderungen an die Entwicklungsumgebung vonseiten Betrieb und Themenintegration werden zusammengetragen und die Machbarkeit abgeklärt, bevor ein Beschluss zur Zukunft der Integrations-DB gefällt werden kann.
+
 ### [OJ] Entwicklungsumgebung: Anforderungen
 
 Definition des gewünschten Funktionsumfangs der Entwicklungsumgebung für Release 1.0 (+/- NETL) und in
@@ -249,11 +263,6 @@ Config-Deployment auf Testumgebung gleich wie Review?
 Config-Deployment auf Basis eines fixierten Repo-Zustands (git-Tag)?
 Müsste der previous-Stand auf S3 ignoriert werden?
 Der Datenstand in der DB muss zum Repo-Zustand passen.
-
-### [CR] Integrationsumgebung: Betrieb mit Themen-Rollout
-
-Klärung der Frage, was es für das Themen-Rollout bedeutet, wenn die Integrationsumgebung bzw. -DB
-weiterbetrieben wird.
 
 ## Übergeordnete Arbeiten
 
