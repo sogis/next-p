@@ -243,7 +243,7 @@ Der wesentliche Unterschied zwischen der heutigen Integrationsumgebung und der k
 (\*) Lösung: Test müsste stabiler gehalten werden und dafür Dev ausgebaut; Ausbau von Dev ist ohnehin vorgesehen, längerfristig.
 
 Besprechung OJ, MP & CR am 22.12.2026:\
-Alle Nutzergruppen (Betrieb, Themenintegration, Fachapplikationen) haben Bedarf für eine "stabile" Test-Serverumgebung inklusive dedizierte DB. Die Kernfrage lautet, ob die lokale Entwicklungsumgebung so ausgebaut werden kann, dass der Betrieb das Softwaretesting weitgehend auf diese auslagern kann, so dass die Testumgebung relativ stabil gehalten werden könnte. Beschluss: Anforderungen an die Entwicklungsumgebung vonseiten Betrieb und Themenintegration werden zusammengetragen und die Machbarkeit abgeklärt, bevor ein Beschluss zur Zukunft der Integrations-DB gefällt werden kann.
+Alle Nutzergruppen (Betrieb, Themenintegration, Fachapplikationen, evtl. auch GIS-Koordinatoren) haben Bedarf für eine "stabile" Test-Serverumgebung inklusive dedizierte DB. Die Kernfrage lautet, ob die lokale Entwicklungsumgebung so ausgebaut werden kann, dass der Betrieb das Softwaretesting weitgehend auf diese auslagern kann, so dass die Testumgebung relativ stabil gehalten werden könnte. Beschluss: Anforderungen an die Entwicklungsumgebung vonseiten Betrieb und Themenintegration werden zusammengetragen und die Machbarkeit abgeklärt, bevor ein Beschluss zur Zukunft der Integrations-DB gefällt werden kann (was wollen wir mit Release 1.0 umsetzen, was im Endausbau).
 
 ### [OJ] Entwicklungsumgebung: Anforderungen
 
