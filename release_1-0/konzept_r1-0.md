@@ -328,7 +328,8 @@ können.) ohne Integrations-DB nicht wirklich.
    * ständiges Test Schema auf der Review Umgebung. Würde allerdings ein ständiges "in_review: true" für das zugehörige Thema voraussetzen? => fehleranfällig!
    * Review Umgebung zeigt auf das DB Schema in der Integrations-DB => selektiv für einzelne Themen nicht sinnvoll.
 - Die Integrations-DB spielt auch für das AGI als preProd Umgebung eine wichtige Rolle. Vor dem Ausrollen neuer Versionen des Web GIS Client und auch der Datenbank werden hier wichtige "Real Life" Tests durchgeführt. Durch die tägliche Nutzung der Integrationsumgebung im Erfassungs- und Publikationsprozess können neue Versionen hier vor dem Rollout auf Produktion nochmals ausgiebig getestet werden. Auf die äusserst wertvollen Erkenntnisse aus diesen preProd Tests kann eigentlich nicht verzichtet werden (=> Qualitätsverschlechterung). Automatisierte Tests können die Erkenntnisse aus dieser Testphase nur bedingt ersetzen.
-Teilweise kommt es in neuen Versionen des Web GIS Clients auch zu Schemaanpassungen an den Config-Dateien. Was Anpassungen an der Ableitung der Komponenten-Konfiguration bedingt und möglicherweise auch den den Themenkonfigurationen.
+Teilweise kommt es in neuen Versionen des Web GIS Clients auch zu Schemaanpassungen an den Config-Dateien. Was Anpassungen an der Ableitung der Komponenten-Konfiguration bedingt und möglicherweise auch den den Themenkonfigurationen (nicht relevant für Integratios-DB).
+- Wir konstruieren mit der Review Umgebung eine Umgebung, die den Status "Review" hat, die Daten zeigen aber meistens auf Prod Daten. Das wird vor allem beim Test neuer Versionen ein Problem, wenn auch Datenerfassungsprozesse getestet werden oder auch beim Anpassen von Editierformularen ohne Modelländerung. Es birgt ein Risiko, dass (unbewusst) Veränderungen an produktiven Daten vorgenommen werden. Man müsste GIS Koordinatoren und Datenherren klar machen, dass das zwar die Review Umgebung ist, die Daten aber trotzdem meist produktiv sind.
 
 **Lösungsansätze**
 - Testfenster in denen ausgewählte Nutzer bereits auf der Integrationsumgebung (Review) arbeiten. Setzt voraus, dass diese dort die aktuellen Daten zur Verfügung haben => Das ist vor allem bei neuen DB Versionen nicht wirklich machbar.
@@ -343,6 +344,8 @@ Teilweise kommt es in neuen Versionen des Web GIS Clients auch zu Schemaanpassun
 
 - Was würde sich explizit am Prozess ändern, wenn wir die Integrations-DB beibehalten würden?
 Wenn ich den ganzen Prozess richtig verstanden habe, dann muss doch bei Schemaänderungen ohnehin vor (oder nach?) dem Rollout noch manuell die Datenmigration durchgeführt werden. Dann könnte man doch hier einfach noch den Schritt Schema erstellen ergänzen? Durch die Eigenverantwortung der Themenintegratoren für "ihr" Rollout ist die Situation doch eine ganz andere als bisher, als sie irgendwann die Anpassung abgeschlossen haben und dann evtl. vergessen haben, dass beim Layer Rollout diese Schemaanpassung auch noch auf Prod (von mir) nachgezogen werden muss => sprich das Hauptargument, die Fehleranfälligkeit nimmt ab, sehe ich hier eigentlich nicht mehr. Und auch das Argument aufwändig sehe ich eigentlich nicht, dass es gerade mal ein zusätzlicher Schritt im Prozess notwendig ist, gleichzeitig der Betrieb aber einheitlicher und klarer ist, sowie das Fehlerrisiko im Betrieb abnimmt (geringer bleibt).
+
+Was ist mit Kopie der Daten von Prod nach Integration bevor man startet (Mögliche Lösungen netl copy, agi-schema-dump job)?
 
 - 
 Abbau der Integrationsumgebung resp. Integrations-DBs? Abhängigkeiten identifizieren wie:
